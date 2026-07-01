@@ -1,0 +1,72 @@
+\section{Implementation Details}
+
+\subsection{Repository Structure and Modules}
+The repository contains multiple implementations and support files. The core deployable solution uses the \texttt{backend/} and \texttt{frontend/} folders.
+
+The source tree shows a deliberate separation between experimentation and deployment. The top-level Streamlit prototype is useful for fast local validation, while the backend and frontend folders reflect the final user-facing system.
+
+\begin{table}[H]
+\centering
+\caption{Key Repository Modules}
+\small
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{>{\raggedright\arraybackslash}p{4.2cm} >{\raggedright\arraybackslash}p{9.3cm}}
+\toprule
+\textbf{Module / File} & \textbf{Implementation Responsibility} \\
+\midrule
+backend/app.py & API routing for analysis, generation, chat, and PDF download \\
+backend/services/analyzer.py & Syllabus parsing, PYQ extraction, scoring, and pattern extraction \\
+backend/services/generator.py & Pattern-aware and allocation-aware question generation \\
+backend/services/chat\_agent.py & Conversational pattern updates and header refinement \\
+backend/services/pdf\_maker.py & Formatted PDF rendering with header image/text support \\
+frontend/src/pages/UploadPage.jsx & Input capture, template selection, analysis trigger \\
+frontend/src/pages/StudioPage.jsx & Interactive pattern blueprint, AI chat, preview, and export flow \\
+app.py + utils.py & Streamlit prototype path for direct local experimentation \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Backend API Endpoints}
+\begin{table}[H]
+\centering
+\caption{REST Endpoints Implemented in Flask Backend}
+\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.4cm} >{\raggedright\arraybackslash}p{3.3cm} >{\raggedright\arraybackslash}p{7.4cm}}
+\toprule
+\textbf{Method} & \textbf{Endpoint} & \textbf{Purpose} \\
+\midrule
+POST & /api/analyze & Extract topics, compute priority, infer paper pattern \\
+POST & /api/generate & Generate question paper content using pattern and/or allocation \\
+POST & /api/chat & Process user instructions and update pattern via JSON action \\
+POST & /api/download-pdf & Create and return downloadable PDF from generated content \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The API design keeps the frontend thin. Each route has a single responsibility and returns JSON or a generated file, which is exactly what the studio interface needs.
+
+\subsection{Frontend Workflow}
+The frontend application maintains a staged user journey:
+\begin{enumerate}[leftmargin=1.2cm]
+\item Upload syllabus text, PYQ PDFs, and optional reference PDF.
+\item Select exam template (auto-detect / MU style / default).
+\item Trigger analysis and receive priority scores and draft pattern.
+\item Enter Studio mode for chat-based refinements.
+\item Generate paper, verify preview, and download final PDF.
+\end{enumerate}
+
+The upload page serves as a controlled intake screen. The studio mode preserves state so the user can continue editing without repeating the upload step.
+
+\subsection{Dependencies and Build Stack}
+The backend stack uses Flask, model integration libraries, and PDF tooling, while the frontend uses React, routing, animation support, and Vite-based build tooling. The repository also includes a Streamlit prototype path for rapid local experimentation.
+
+\subsection{Error Handling and Operational Notes}
+\begin{itemize}[leftmargin=1.2cm]
+\item APIs return structured JSON error responses and HTTP status codes.
+\item Temporary files for PDF/PYQ processing are cleaned after processing.
+\item Header image is accepted as base64 input and decoded server-side.
+\item Fallback logic exists for syllabus parsing if model-assisted extraction fails.
+\item The deployed frontend points to the hosted backend API base URL.
+\end{itemize}
+

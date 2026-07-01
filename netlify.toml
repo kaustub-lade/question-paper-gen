@@ -1,0 +1,9 @@
+[build]
+  base = "."
+  publish = "frontend"
+  command = "# no build command needed for static site"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

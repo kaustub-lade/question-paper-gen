@@ -1,0 +1,118 @@
+{
+  "id": "abec8730-09af-4ced-988f-1d22849b241e",
+  "title": "syllabus.png",
+  "created_at": "2026-03-30T10:29:46.144880",
+  "updated_at": "2026-03-30T10:29:46.144880",
+  "api_key": "",
+  "analysis_data": {
+    "default_allocation": {
+      "Data Collection & Sampling Methods": 1,
+      "Functions – Importance – Uses and Limitations of Statistics": 1,
+      "Introduction to Multiple Linear Regression": 1,
+      "Introduction to Regression": 1,
+      "Introduction to Statistics": 1,
+      "Mathematical and Statistical Equation – Meaning of Intercept and Slope – Error term – Measure for Model Fit –R2 – MAE – MAPE": 1,
+      "Multiple Linear Regression Model, Partial Regression Coefficients, Testing Significance overall significance of Overall fit of the model, Testing for Individual Regression Coefficients": 1,
+      "Null and Alternative hypotheses. Types of errors. Neyman-Pearson lemma- MP and UMP tests": 1,
+      "Primary & Secondary data, Sources of data, Methods of collecting data": 1,
+      "Random sample -Parametric point estimation unbiasedness and consistence - method of moments and method of maximum likelihood": 1,
+      "Sampling – Census & Sample methods –Methods of sampling, Probability Sampling and Non-Probability Sampling": 1,
+      "Statistical data- Classification, Tabulation, Diagrammatic & Graphic representation of data": 1,
+      "Statistical inference": 1,
+      "Tests of hypotheses": 1
+    },
+    "extracted_header": "**Exam Header Information**\n\nTE/CMPN/Sem-VI (C-2019)/Dec-2022",
+    "frequency": {
+      "Data Collection & Sampling Methods": 2,
+      "Introduction to Regression": 1,
+      "Statistical data- Classification, Tabulation, Diagrammatic & Graphic representation of data": 2,
+      "Statistical inference": 7
+    },
+    "paper_pattern": null,
+    "priority_scores": {
+      "Data Collection & Sampling Methods": 0.564,
+      "Functions – Importance – Uses and Limitations of Statistics": 0.45,
+      "Introduction to Multiple Linear Regression": 0.6,
+      "Introduction to Regression": 0.657,
+      "Introduction to Statistics": 0.45,
+      "Mathematical and Statistical Equation – Meaning of Intercept and Slope – Error term – Measure for Model Fit –R2 – MAE – MAPE": 0.6,
+      "Multiple Linear Regression Model, Partial Regression Coefficients, Testing Significance overall significance of Overall fit of the model, Testing for Individual Regression Coefficients": 0.6,
+      "Null and Alternative hypotheses. Types of errors. Neyman-Pearson lemma- MP and UMP tests": 0.375,
+      "Primary & Secondary data, Sources of data, Methods of collecting data": 0.45,
+      "Random sample -Parametric point estimation unbiasedness and consistence - method of moments and method of maximum likelihood": 0.45,
+      "Sampling – Census & Sample methods –Methods of sampling, Probability Sampling and Non-Probability Sampling": 0.45,
+      "Statistical data- Classification, Tabulation, Diagrammatic & Graphic representation of data": 0.564,
+      "Statistical inference": 0.85,
+      "Tests of hypotheses": 0.375
+    },
+    "pyq_table_density": 0.642,
+    "pyq_use_tables": true,
+    "syllabus_topics": {
+      "Data Collection & Sampling Methods": 6,
+      "Functions – Importance – Uses and Limitations of Statistics": 6,
+      "Introduction to Multiple Linear Regression": 8,
+      "Introduction to Regression": 8,
+      "Introduction to Statistics": 6,
+      "Mathematical and Statistical Equation – Meaning of Intercept and Slope – Error term – Measure for Model Fit –R2 – MAE – MAPE": 8,
+      "Multiple Linear Regression Model, Partial Regression Coefficients, Testing Significance overall significance of Overall fit of the model, Testing for Individual Regression Coefficients": 8,
+      "Null and Alternative hypotheses. Types of errors. Neyman-Pearson lemma- MP and UMP tests": 5,
+      "Primary & Secondary data, Sources of data, Methods of collecting data": 6,
+      "Random sample -Parametric point estimation unbiasedness and consistence - method of moments and method of maximum likelihood": 6,
+      "Sampling – Census & Sample methods –Methods of sampling, Probability Sampling and Non-Probability Sampling": 6,
+      "Statistical data- Classification, Tabulation, Diagrammatic & Graphic representation of data": 6,
+      "Statistical inference": 6,
+      "Tests of hypotheses": 5
+    }
+  },
+  "pattern": {
+    "Q1": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q2": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q3": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q4": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q5": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    }
+  },
+  "syllabus_text": "Module  | Content                                  | Hrs\n---------|-----------------------------------------|-----\n**1**     | Introduction to Statistics               | **6**\n          | Functions – Importance – Uses and Limitations of Statistics. Statistical data- Classification, Tabulation, Diagrammatic & Graphic representation of data\n**2**     | Data Collection & Sampling Methods      | **6**\n          | Primary & Secondary data, Sources of data, Methods of collecting data. Sampling – Census & Sample methods –Methods of sampling, Probability Sampling and Non-Probability Sampling.\n**3**     | Introduction to Regression              | **8**\n          | Mathematical and Statistical Equation – Meaning of Intercept and Slope – Error term – Measure for Model Fit –R2 – MAE – MAPE.\n**4**     | Introduction to Multiple Linear Regression| **8**\n          | Multiple Linear Regression Model, Partial Regression Coefficients, Testing Significance overall significance of Overall fit of the model, Testing for Individual Regression Coefficients\n**5**     | Statistical inference                  | **6**\n          | Random sample -Parametric point estimation unbiasedness and consistence - method of moments and method of maximum likelihood.\n**6**     | Tests of hypotheses                     | **5**\n          | Null and Alternative hypotheses. Types of errors. Neyman-Pearson lemma- MP and UMP tests.",
+  "pyq_count": 2,
+  "topic_count": 14,
+  "topics": {
+    "Data Collection & Sampling Methods": 6,
+    "Functions – Importance – Uses and Limitations of Statistics": 6,
+    "Introduction to Multiple Linear Regression": 8,
+    "Introduction to Regression": 8,
+    "Introduction to Statistics": 6,
+    "Mathematical and Statistical Equation – Meaning of Intercept and Slope – Error term – Measure for Model Fit –R2 – MAE – MAPE": 8,
+    "Multiple Linear Regression Model, Partial Regression Coefficients, Testing Significance overall significance of Overall fit of the model, Testing for Individual Regression Coefficients": 8,
+    "Null and Alternative hypotheses. Types of errors. Neyman-Pearson lemma- MP and UMP tests": 5,
+    "Primary & Secondary data, Sources of data, Methods of collecting data": 6,
+    "Random sample -Parametric point estimation unbiasedness and consistence - method of moments and method of maximum likelihood": 6,
+    "Sampling – Census & Sample methods –Methods of sampling, Probability Sampling and Non-Probability Sampling": 6,
+    "Statistical data- Classification, Tabulation, Diagrammatic & Graphic representation of data": 6,
+    "Statistical inference": 6,
+    "Tests of hypotheses": 5
+  }
+}

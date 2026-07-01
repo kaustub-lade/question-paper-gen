@@ -1,0 +1,126 @@
+% ------------------ Certificate ------------------
+\begin{center}
+\section*{CERTIFICATE}
+\end{center}
+\addcontentsline{toc}{section}{Certificate}
+
+\vspace*{1.2cm}
+\justifying
+This is to certify that the Mini Project entitled ``\ProjectTitle'' is a bonafide work of \\
+\vspace{0.15cm}
+\textbf{\StudentOne\ (\RollOne)} and \textbf{\StudentTwo\ (\RollTwo)} submitted to the University of Mumbai in \\
+partial fulfillment of the requirement for the award of the degree of \\
+\textbf{``Bachelor of Engineering''} in \textbf{``Computer Engineering''}.
+
+\vspace{2.3cm}
+\begin{center}
+\textbf{(\SupervisorName)}\\
+Supervisor
+\end{center}
+
+\vspace{2.0cm}
+\begin{center}
+\begin{minipage}[t]{0.47\textwidth}
+\centering
+\textbf{(\HODName)}\\
+Head of Department
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.47\textwidth}
+\centering
+\textbf{(\PrincipalName)}\\
+Principal
+\end{minipage}
+\end{center}
+
+\clearpage
+
+% ------------------ Approval Page ------------------
+\section*{Mini Project Approval}
+\addcontentsline{toc}{section}{Mini Project Approval}
+
+\vspace*{1.2cm}
+\begin{center}
+This Mini Project entitled ``\ProjectTitle'' by \\
+\textbf{\StudentOne\ (\RollOne)} and \textbf{\StudentTwo\ (\RollTwo)} is approved for the degree of \\
+\textbf{Bachelor of Engineering in Computer Engineering}.
+\end{center}
+
+\vspace{1.6cm}
+\begin{flushright}
+\textbf{Examiners}\\[0.9cm]
+1. \rule{7.5cm}{0.4pt}\\
+(Internal Examiner Name \& Sign)\\[0.8cm]
+2. \rule{7.5cm}{0.4pt}\\
+(External Examiner Name \& Sign)
+\end{flushright}
+
+\vspace{1.2cm}
+\begin{flushleft}
+Date: \rule{4cm}{0.4pt}\\[0.7cm]
+Place: \rule{4cm}{0.4pt}
+\end{flushleft}
+
+\clearpage
+
+\tableofcontents
+
+\clearpage
+\pagenumbering{roman}
+\setcounter{page}{1}
+\pagestyle{fancy}
+
+\begin{center}
+\section*{Abstract}
+\end{center}
+\addcontentsline{toc}{section}{Abstract}
+\justifying
+This mini project implements an AI-powered system that automates question paper generation using syllabus data, previous year papers, and optional reference patterns. The repository contains a Flask backend with analysis and generation APIs, a React + Vite frontend for upload and interactive paper design, and PDF output support through FPDF. The analysis pipeline extracts module-wise syllabus hours, computes topic priority scores from historical question frequency, and creates a default allocation strategy. The generation pipeline supports two modes: pattern-driven section generation and topic-allocation-based generation. Additional capabilities include chat-based pattern refinement and institution header customization. The system improves consistency, reduces manual drafting effort, and provides reproducible question paper workflows suitable for departmental usage.
+
+\clearpage
+
+\begin{center}
+\section*{Acknowledgments}
+\end{center}
+\addcontentsline{toc}{section}{Acknowledgments}
+\justifying
+We express our sincere gratitude to our supervisor \SupervisorName\ for guidance, feedback, and domain support throughout this mini project. We thank the Head of Department, all faculty members of the Computer Engineering department, and St. Francis Institute of Technology for providing the infrastructure, encouragement, and academic environment necessary to complete this work.
+
+\clearpage
+
+\section*{List of Abbreviations}
+\addcontentsline{toc}{section}{List of Abbreviations}
+\begin{tabular}{p{4cm} p{10cm}}
+AI & Artificial Intelligence \\
+API & Application Programming Interface \\
+FPDF & Free PDF Library for Python \\
+JSON & JavaScript Object Notation \\
+LLM & Large Language Model \\
+NLP & Natural Language Processing \\
+PYQ & Previous Year Question Paper \\
+RAG & Retrieval-Augmented Generation \\
+UI & User Interface \\
+\end{tabular}
+
+\clearpage
+
+\listoffigures
+\addcontentsline{toc}{section}{List of Figures}
+
+\clearpage
+
+\listoftables
+\addcontentsline{toc}{section}{List of Tables}
+
+\clearpage
+
+\section*{List of Symbols}
+\addcontentsline{toc}{section}{List of Symbols}
+\begin{tabular}{p{3cm} p{10cm}}
+$N$ & Total number of generated questions \\
+$H_{norm}$ & Normalized syllabus hour weight \\
+$F_{norm}$ & Normalized historical frequency weight \\
+$P$ & Final topic priority score \\
+\end{tabular}
+
+\clearpage

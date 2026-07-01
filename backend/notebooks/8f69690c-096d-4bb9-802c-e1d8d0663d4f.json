@@ -1,0 +1,375 @@
+{
+  "id": "8f69690c-096d-4bb9-802c-e1d8d0663d4f",
+  "title": "Analysis - 3/30/2026",
+  "created_at": "2026-03-30T15:51:12.458655",
+  "updated_at": "2026-03-30T15:51:12.458655",
+  "api_key": "",
+  "analysis_data": {
+    "default_allocation": {
+      "Application Protocols for IoT": 1,
+      "Create your own IoT": 1,
+      "Domain Specific IoTs": 1,
+      "Introduction to Internet of Things (IoT)": 1,
+      "The Core IoT Functional Stack": 2,
+      "Things in IoT": 1
+    },
+    "extracted_header": "University of Mumbai\nComputer Engineering\nTE Semester VI\nFH-2022",
+    "frequency": {
+      "Application Protocols for IoT": 4,
+      "Domain Specific IoTs": 2,
+      "Introduction to Internet of Things (IoT)": 4,
+      "The Core IoT Functional Stack": 11,
+      "Things in IoT": 1
+    },
+    "paper_pattern": null,
+    "priority_scores": {
+      "Application Protocols for IoT": 0.745,
+      "Create your own IoT": 0.514,
+      "Domain Specific IoTs": 0.587,
+      "Introduction to Internet of Things (IoT)": 0.745,
+      "The Core IoT Functional Stack": 0.914,
+      "Things in IoT": 0.636
+    },
+    "pyq_table_density": 0.0355,
+    "pyq_texts": [
+      "TEI comp VI | R-19| FH-2022| IOT | 31/05/22 \nQP-code  94000\n\nUniversity of Mumbai\n\nExaminations Commencing from May 2022\n\nProgram: Computer Engineering\n\nCurriculum Scheme: Rev2019\n\nExamination: TE  Semester VI\n\nTime: 2.30 hour Course Code: CSDLO6011 and Course Name: Internet of Things\n\nMax. Marks: 80\n\n| Q1 (20 Marks) | Choose the correct option for following questions. All the Questions are compulsory and carry equal marks |\n| --- | --- |\n| 1. | Identify which is not TRUE about IoT .  <br> Option A: An IoT network is a collection of interconnected devices. <br> Option B: IoT stands for Interconnection of Things. <br> Option C: IoT technology uses sensors and actuators. <br> Option D: IoT technology uses cloud storage to store data. |\n| 2. | The layers in IoT Reference Model by IoTWF occurs in the sequence - <br> Option A: Physical devices- Data Accumulation- Application- Edge Computing <br> Option B: Physical Devices- Data Accumulation- Edge Computing- Application <br> Option C: Physical Devices- Edge Computing- Data Accumulation- Application <br> Option D: Application- Physical Devices- Edge Computing- Data Accumulation |\n| 3. | The standardized architecture of M2M IoT does not achieve <br> Option A: Decompose IoT problem to smaller parts. <br> Option B: Identify different technologies at each layer and how they relate to one another. <br> Option C: Have a process of defining interfaces that leads to interoperability <br> Option D: Define a tiered security model that does not enforce the transition points between levels |\n| 4. | The following protocol is used to link all devices in IoT- <br> Option A: UDP <br> Option B: HTTP <br> Option C: TCP/IP <br> Option D: COAP |\n| 5. | MQTT stands for <br> Option A: Message Queue Telemetry Transport <br> Option B: Message Query Telemetry Transport <br> Option C: Meta Query Telemetry Transport <br> Option D: Multiple Query Telemetry Transport |\n| 6. | Following is NOT an IoT Board- <br> Option A: Arduino Uno <br> Option B: Beagle Bone Black <br> Option C: Particle Photon <br> Option D: Microsoft Azure |\n| 7. | Which of the following Access network sublayer works in least range , <br> Option A: HAN <br> Option B: FAN <br> Option C: PAN <br> Option D: LAN |\n\n 39 \nCE8FC8BF836D3DA4C7A0BD14DC2988CB \n1 | P a g e\n\nThe text in the image is as follows:\n\n**Top Section: Multiple Choice Questions**\n\n8. REST API is used in IoT applications for-\nOption A: Developing web applications\nOption B: Managing network devices\nOption C: Programming IoT boards\nOption D: Protocol management\n\n9. When SCADA is deployed in LLN which technology is used\nOption A: TCP\nOption B: UDP\nOption C: MAP-T\nOption D: RTU\n\n10. Which of the following is not part of Layer 2 communication network layer\nOption A: Access Network Sublayer\nOption B: Gateways and Backhaul Sublayer\nOption C: IoT Network Management Sublayer\nOption D: Application and analytics layer\n\n**Middle Section: Short Answer Questions**\n\n**Q2 (20 Marks)**\nSolve any FOUR Questions - 5 marks each\n\nA. Define sensors in IoT? Give Classification of sensors and explain any 4 types of sensors.\nB. Explain in brief- The IoT World Forum (IoTWF) Standardized Architecture.\nC. Compare and contrast: Wired and Wireless Sensor Networks. Explain the different network topologies for WSN.\nD. Write short note on- Micro-Electro-Mechanical Systems (MEMS)\nE. Discuss in brief: Gateways and Backhaul Sublayer in Core IoT Functional Stack.\nF. Explain Characteristics and Trends in Smart object.\n\n**Q3 (20 Marks)**\nSolve any FOUR Questions - 5 marks each\n\nA. Compare and contrast: Application Layer protocols.\nB. Elaborate the working model of smart city.\nC. Explain features of ESP32.\nD. Write Short Note on- JSON-LD\nE. Compare different IoT Boards in terms of connectivity.\nF. Explain IoT Application Transport Methods in brief.\n\n**Q4 (20 Marks)**\nSolve any FOUR Questions - 5 marks each\n\nA. Write Short Note on- SCADA.\nB. Explain following Access Technologies with application area of each- \n1. Zigbee 2. BLE 3. RFID 4. Cellular (3G/4G/5G) 5. LPWANs\nC. What is IoT? What is its impact? How it is different from Digitization.\nD. Compare and contrast: Arduino and Raspberry Pi\nE. Explain an IoT Software platform - REST.\nF. Discuss Clustered architecture of Wireless Sensor Networks.\n\n**Bottom Section:**\n\nCE8FC8BF836D3DA4C7A0BD14DC2988CB\n2 | Page",
+      "ofa\nsub\nj3\nTE (ro,'no Sarn V t R. -t q Srt\n(3\nInstructions:\n1) Attempt any Four question.\n2) Ali question carries equal\n3) Figures to the right indicate\n4) Illustrate your answers\n5) Assume suitable\nQ.l A) Discuss in\nQ.1 B) Explain\nI\nQ.2 A)\nQ.2 B)\nQ.3\nQ.4\nPaper / Subject Code: 89285 I\nIOT\nif\nparts\n80I\ne\nit.\nC)\n(1\nMarks)\n(10 Marks)\n(10 Marks)\nSerial DNP3\n(10 Marks)\nI 23at\n.'i*.r\nL\nwith\nthe\nA)\nin IoT\nA)\nneat\nof\nln\non-\nneat\nIOT.\nBenefits\nPage 1 of I\nDifferentiate between\nof sensors and actuators with\n(10 Marks)\ncharacteristics of Smart object. Give\n(10 Marks)\nforand\nIP\nfor a\nDNP3.\nany\nQ.6\n6B)\nii)\nshort\n2C4854 A85DC28O446DC2BCFEDD 1 F27 1 5\n(10 Marks)",
+      "**Paper / Subject Code: 89285 / Internet of Things (DLOC)**\n\n**TE SEM VI/ COMP/C SCHEME/ MAY2023/20.12.2023**\n\n**Max. Marks: 80**\n\n**Time: 3 Hours**\n\n**Instructions:**\n\n1) Attempt any Four question out of six questions.\n\n2) All question carries equal marks.\n\n3) Illustrate your answers with neat sketches wherever necessary.\n\n4) Figures to the right indicate full marks.\n\n5) Assume suitable additional data, if necessary and clearly state it.\n\n6) All sub-questions of the same question should be grouped together.\n\n**Q.1 (a)** Give the function of each layer of a seven-layer IoT architectural reference model published by IoTWF architectural committee. **10**\n\n**(b)** What is meaning of Smart object? Give the Security and privacy concerns of Smart objects in Internet of things. **05**\n\n**(c)** Explain the characteristics of Smart object. Give the trends in smart objects. **05**\n\n**Q.2 (a)** Explain the architectural classification of smart objects according to Things: Sensors and Actuators Layer. Give the classification of networks according to access technologies and distances considering in IoT based applications. **10**\n\n**(b)** What are the factors based on the type of device involved and the function it will perform helps to choose right protocol for a particular IoT application? **05**\n\n**(c)** Compare with suitable parameters COAP and MQTT application protocols used for IoT applications. **05**\n\n**Q.3 (a)** Describe top 10 applications of IoT in existing market place. **10**\n\n**(b)** Compare with suitable parameters between Raspberry Pi and Arduino. **05**\n\n**(c)** Why RESTful JSON is a popular choice for IoT applications? **05**\n\n**Q.4 (a)** What is Fog Computing? Give advantages and disadvantages of Fog computing. **05**\n\n**(b)** What is Edge Computing? Give advantages and disadvantages of Edge computing. **05**\n\n**(c)** Explain the different types of sensors are used for measuring one of the physical properties and give its representative examples. **10**\n\n**Q.5 (a)** Explain in detail about Smart services in IoT system. **05**\n\n**(b)** Write a short note on \u201cData Analytics Versus Business Benefits\u201d. **05**\n\n**(c)** Draw and explain neat diagram of Protocol Stack for Transporting Serial DNP3 SCADA over IP. Give meaning of a master/slave relationship in DNP3. **10**\n\n**Q.6 (a)** Explain at least five use cases where IoT involvements will convert cities into smart cities. **10**\n\n**(b)** Compare any Five IoT software platforms with suitable parameters. **10**\n\n**40854**\n\n**Page 1 of 1**",
+      "3807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA1700\n3807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA1700\n3807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA1700\n3807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA1700\n3807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA1700\n3807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA1700\n3807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA1700\n3807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA1700\n3807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA17003807396A0DA7E51154F8C49B79EA1700\n27003 \n \n \nTime: 3 hours                                                                           Max. Marks: 80 \n======================================================================== \n Instructions: \n1) Solve any FOUR questions. \n2) All question carries equal marks. \n3) Figures to the right indicate full marks. \n4) Assume suitable additional data, if necessary and clearly state it. \n \nQ. 1 a) Discuss IOTWF Standardized Architecture.      (5 M) \n        b) Explain Raspberry Pi with diagram.        (5 M) \n        c)  Describe Zigbee protocol stack using IEEE 802.15.4.     (10 M) \n \nQ.2 a) What are gateways and backhaul sub layers?      (5 M) \n      b) Briefly explain Adapting SCADA for IP.       (5 M) \n      c) What do you mean by SoC? Also explain its applications.     (10 M) \n \nQ.3 a) Describe various health & lifestyle domain specific IOT.     (5 M) \n       b) Explain the different pin/parts of Arduino Uno board.     (5 M) \n       c) Describe data vs. network analytics for an IoT network.      (10 M) \n \nQ.4 a) Write short notes on BLE.        (5 M) \n     b) Differentiate between Sensors and actuators with neat diagram.    (5 M) \n      c) What is IoT? Explain IoT blocks in detail. List out the different IOT Challenges.   (10 M) \n \nQ.5 a) Explain IOT Application layer with a neat diagram.     (5 M) \n      b) Discuss the concept of Edge computing.       (5 M) \n     c) Explain MQTT. Compare - COAP and MQTT.      (10 M) \n \nQ.6 a) Describe Architecture of Wireless Sensor Network.     (5 M) \n       b) Explain different Energy related IOTs Domain with example.    (5 M) \n       c) What are IOT software platform? Explain in short with an example.   (10 M) \n \n*********** \n \n \n Paper / Subject Code: 89285 / Internet of Things (DLOC)\n3807396A0DA7E51154F8C49B79EA1700",
+      "X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4\nX237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4\nX237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4\nX237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4\nX237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4\nX237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4\nX237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4\nX237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4\nX237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4\n55011 \n \n \n \n \n \n \nTime: 3 Hours                                                                          Max. Marks: 80 \n \n \nInstructions: \n1) Attempt any Four question out of six questions. \n2) All question carries equal marks. \n3) Illustrate your answers with neat sketches wherever necessary. \n4) Figures to the right indicate full marks. \n5) Assume suitable additional data, if necessary and clearly state it. \n6) All sub-questions of the same question should be grouped together. \n \nQ.1 (a) What is IoT? Compare with suitable criterion between Operational \nTechnology (OT) and Information Technology (IT). \n10 \n (b) With suitable examples, explain the types of sensors used in IoT systems. 10 \n    \nQ.2 (a) Explain the Smart Things: architectural classification considering Layer 1 \nThings-Sensors and Actuators Layer.  \n10 \n (b) Give the Categories of IoT application protocols and their transport \nmethods. Describe the factors should be considered when selecting a \ntransport layer for an IoT application layer protocol. \n10 \n    \nQ.3 (a) Discuss the application of IoT in Cities. 10 \n (b) Compare with suitable factors Microsoft Azure IoT and Google Cloud IoT \nused as IoT Software platforms. \n10 \n    \nQ.4 (a) Give the function of each layer of a seven-layer IoT architectural reference \nmodel published by IoTWF architectural committee. \n10 \n (b) Explain the Enabling IoT Technologies. 10 \n    \nQ.5 (a) Explain Gateways and Backhaul Sublayer considering Layer 2: \nCommunications Network Layer in IoT.  \n10 \n (b) Give the key components of a SCADA system. Describe CoAP message \nfields. \n10 \n    \nQ.6 (a) Describe the application of IoT in Environment. 10 \n (b) Compare with suitable factors Particle Photon with ESP32 used for IoT \napplication development. \n10 \n    \n    \n \n \n_________________________________ Paper / Subject Code: 89285 / Internet of Things (DLOC)\nX237Y3572F4X237Y3572F4X237Y3572F4X237Y3572F4",
+      "Paper / Subject Code: 89285 / Internet of Things (DLOC)\n\nGE (COMP) IoT Sem VI R-19 C Scheme\n26.05-2025\n\nDuration: 3hrs\n[Max Marks: 80]\n\nN.B.: (1) Question No 1 is Compulsory.\n(2) Attempt any three questions out of the remaining five.\n(3) All questions carry equal marks.\n(4) Assume suitable data, if required and state it clearly.\n\n1 Attempt any FOUR\na Explain IoT Application Transport Methods in brief.\nb Explain IoTWF Standardized Architecture with a neat diagram.\nc Explain different types of sensors.\nd What is IoT? Discuss various challenges w.r.t IoT applications.\ne Describe Raspberry PI with its pin diagram.\n\n2 a Explain Generic Web-Based Protocols. [10]\nb Explain the following layers in Core IoT Functional Stack-\n1. Gateways and Backhaul Sublayer\n2. Communications Network Layer\n\n3 a Which IoT protocol is used for smart home automation? How will you [10]\nprovide security for these applications with the suggested protocol?\nb Explain in brief- IoT software platforms. [10]\n\n4 a Explain RFID and NFC with a neat diagram. [10]\nb Differentiate MQTT and COAP. [10]\n\n5 a Compare various boards and platforms in terms of connectivity. [10]\nb Explain BLE and ZigBee. [10]\n\n6 a Explain the concept of Edge computing, Fog computing and Cloud [10]\ncomputing. How they are related to each other?\nb Write short note on Smart City considering various IoT platforms, [10]\ntypes of sensors, IOT boards, communication technologies and\nprotocols.\n\n QP code 82413\nProg. code 1T00736\n*********************"
+    ],
+    "pyq_use_tables": true,
+    "syllabus_text": "Module Content Hrs\r\n1 Introduction to Internet of Things (IoT) 7\r\n1.1 What is IoT? - IoT and Digitization\r\n1.2 IoT Impact \u2013 Connected Roadways, Connected Factory, Smart Connected\r\nBuildings, Smart Creatures\r\n1.3 Convergence of IT and OT, IoT Challenges\r\n1.4 The oneM2M IoT Standardized Architecture\r\n1.5 The IoT World Forum (IoTWF) Standardized Architecture\r\n1.6 IoT Data Management and Compute Stack \u2013 Design considerations and Data\r\nrelated problems, Fog Computing, Edge Computing, The Hierarchy of Edge, Fog\r\nand Cloud\r\n2 Things in IoT 7\r\n2.1 Sensors/Transducers \u2013 Definition, Principles, Classifications, Types,\r\nCharacteristics and Specifications\r\n2.2 Actuators -\u2013 Definition, Principles, Classifications, Types, Characteristics and\r\nSpecifications\r\n2.3 Smart Object \u2013 Definition, Characteristics and Trends\r\n2.4 Sensor Networks \u2013 Architecture of Wireless Sensor Network, Network Topologies\r\n2.5 Enabling IoT Technologies - Radio Frequency Identification Technology, MicroElectro-Mechanical Systems (MEMS), NFC (Near Field Communication),\r\nBluetooth Low Energy (BLE), LTE-A (LTE Advanced), IEEE 802.15.4\u2013\r\nStandardization and Alliances, ZigBee.\r\n3 The Core IoT Functional Stack 6\r\n3.1 Layer 1 \u2013 Things: Sensors and Actuators Layer\r\n3.2 Layer 2 \u2013 Communications Network Layer, Access Network Sublayer, Gateways\r\nand Backhaul Sublayer, Network Transport Sublayer, IoT Network Management\r\nSublayer\r\n3.3 Layer 3 \u2013 Applications and Analytics Layer, Analytics Vs. Control Applications,\r\nData Vs. Network Analytics, Data Analytics Vs. Business Benefits, Smart Services\r\n4 Application Protocols for IoT 7\r\n4.1 The Transport Layer\r\n4.2 IoT Application Transport Methods\r\n4.3 Application Layer Protocol Not Present\r\n4.4 SCADA - Background on SCADA, Adapting SCADA for IP, Tunneling Legacy\r\nSCADA over IP Networks, SCADA Protocol Translation, SCADA Transport over\r\nLLNs with MAP-T,\r\n4.5 Generic Web-Based Protocols\r\n4.6 IoT Application Layer Protocols \u2013 CoAP and MQTT\r\n5 Domain Specific IoTs 6\r\n5.1 Home Automation \u2013 Smart Lighting, Smart Appliances, Intrusion Detection,\r\nSmoke/Gas Detectors\r\n5.2 Cities \u2013 Smart Parking, Smart Lighting, Smart Roads, Structural Health\r\nMonitoring, Surveillance\r\n5.3 Environment \u2013 Weather Monitoring, Air Pollution Monitoring, Noise Pollution\r\nMonitoring, Forest Fire Detection, River Floods Detection\r\n5.4 Energy \u2013 Smart Grids, Renewable Energy Systems, Prognostics\r\n5.5 Retail \u2013 Inventory Management, Smart Payments, Smart Vending Machines\r\n5.6 Logistics \u2013 Route Generation & Scheduling, Fleet Tracking, Shipment Monitoring\r\n5.7 Agriculture \u2013 Smart Irrigation, Green House Control\r\n5.8 Industry \u2013 Machine Diagnostics & Prognosis, Indoor Air Quality Monitoring\r\n5.9 Health & Lifestyle \u2013 Health & Fitness Monitoring, Wearable Electronics\r\n6 Create your own IoT 6\r\n6.1 IoT Hardware - Arduino, Raspberry Pi, ESP32, Cloudbit/Littlebits, Particle\r\nPhoton, Beaglebone Black.\r\n6.2 IoT Software - languages for programming IoT hardware, for middleware\r\napplications and API development, for making front ends, REST and JSON-LD\r\n6.3 A comparison of IoT boards and platforms in terms of computing\r\n6.4 A comparison of IoT boards and platforms in terms of development environments\r\nand communication standards\r\n6.5 A comparison of boards and platforms in terms of connectivity\r\n6.6 A comparison of IoT software platforms\r\n",
+    "syllabus_topics": {
+      "Application Protocols for IoT": 7,
+      "Create your own IoT": 6,
+      "Domain Specific IoTs": 6,
+      "Introduction to Internet of Things (IoT)": 7,
+      "The Core IoT Functional Stack": 6,
+      "Things in IoT": 7
+    }
+  },
+  "pattern": {
+    "Q1": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q2": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q3": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q4": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q5": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    }
+  },
+  "syllabus_text": "Module Content Hrs\n1 Introduction to Internet of Things (IoT) 7\n1.1 What is IoT? - IoT and Digitization\n1.2 IoT Impact \u2013 Connected Roadways, Connected Factory, Smart Connected\nBuildings, Smart Creatures\n1.3 Convergence of IT and OT, IoT Challenges\n1.4 The oneM2M IoT Standardized Architecture\n1.5 The IoT World Forum (IoTWF) Standardized Architecture\n1.6 IoT Data Management and Compute Stack \u2013 Design considerations and Data\nrelated problems, Fog Computing, Edge Computing, The Hierarchy of Edge, Fog\nand Cloud\n2 Things in IoT 7\n2.1 Sensors/Transducers \u2013 Definition, Principles, Classifications, Types,\nCharacteristics and Specifications\n2.2 Actuators -\u2013 Definition, Principles, Classifications, Types, Characteristics and\nSpecifications\n2.3 Smart Object \u2013 Definition, Characteristics and Trends\n2.4 Sensor Networks \u2013 Architecture of Wireless Sensor Network, Network Topologies\n2.5 Enabling IoT Technologies - Radio Frequency Identification Technology, MicroElectro-Mechanical Systems (MEMS), NFC (Near Field Communication),\nBluetooth Low Energy (BLE), LTE-A (LTE Advanced), IEEE 802.15.4\u2013\nStandardization and Alliances, ZigBee.\n3 The Core IoT Functional Stack 6\n3.1 Layer 1 \u2013 Things: Sensors and Actuators Layer\n3.2 Layer 2 \u2013 Communications Network Layer, Access Network Sublayer, Gateways\nand Backhaul Sublayer, Network Transport Sublayer, IoT Network Management\nSublayer\n3.3 Layer 3 \u2013 Applications and Analytics Layer, Analytics Vs. Control Applications,\nData Vs. Network Analytics, Data Analytics Vs. Business Benefits, Smart Services\n4 Application Protocols for IoT 7\n4.1 The Transport Layer\n4.2 IoT Application Transport Methods\n4.3 Application Layer Protocol Not Present\n4.4 SCADA - Background on SCADA, Adapting SCADA for IP, Tunneling Legacy\nSCADA over IP Networks, SCADA Protocol Translation, SCADA Transport over\nLLNs with MAP-T,\n4.5 Generic Web-Based Protocols\n4.6 IoT Application Layer Protocols \u2013 CoAP and MQTT\n5 Domain Specific IoTs 6\n5.1 Home Automation \u2013 Smart Lighting, Smart Appliances, Intrusion Detection,\nSmoke/Gas Detectors\n5.2 Cities \u2013 Smart Parking, Smart Lighting, Smart Roads, Structural Health\nMonitoring, Surveillance\n5.3 Environment \u2013 Weather Monitoring, Air Pollution Monitoring, Noise Pollution\nMonitoring, Forest Fire Detection, River Floods Detection\n5.4 Energy \u2013 Smart Grids, Renewable Energy Systems, Prognostics\n5.5 Retail \u2013 Inventory Management, Smart Payments, Smart Vending Machines\n5.6 Logistics \u2013 Route Generation & Scheduling, Fleet Tracking, Shipment Monitoring\n5.7 Agriculture \u2013 Smart Irrigation, Green House Control\n5.8 Industry \u2013 Machine Diagnostics & Prognosis, Indoor Air Quality Monitoring\n5.9 Health & Lifestyle \u2013 Health & Fitness Monitoring, Wearable Electronics\n6 Create your own IoT 6\n6.1 IoT Hardware - Arduino, Raspberry Pi, ESP32, Cloudbit/Littlebits, Particle\nPhoton, Beaglebone Black.\n6.2 IoT Software - languages for programming IoT hardware, for middleware\napplications and API development, for making front ends, REST and JSON-LD\n6.3 A comparison of IoT boards and platforms in terms of computing\n6.4 A comparison of IoT boards and platforms in terms of development environments\nand communication standards\n6.5 A comparison of boards and platforms in terms of connectivity\n6.6 A comparison of IoT software platforms\n",
+  "pyq_count": 6,
+  "topic_count": 6,
+  "topics": {
+    "Application Protocols for IoT": 7,
+    "Create your own IoT": 6,
+    "Domain Specific IoTs": 6,
+    "Introduction to Internet of Things (IoT)": 7,
+    "The Core IoT Functional Stack": 6,
+    "Things in IoT": 7
+  },
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "id": "IoT_Module",
+        "name": "Introduction to Internet of Things (IoT)",
+        "val": 10,
+        "bloom": "Remember",
+        "color": "#3182bd"
+      },
+      {
+        "id": "IoT_Definition",
+        "name": "What is IoT?",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "IoT_Impact",
+        "name": "IoT Impact",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Connected_Roadways",
+        "name": "Connected Roadways",
+        "val": 2,
+        "bloom": "Apply",
+        "color": "#fdd0a2"
+      },
+      {
+        "id": "Smart_Connected_Buildings",
+        "name": "Smart Connected Buildings",
+        "val": 2,
+        "bloom": "Apply",
+        "color": "#fdd0a2"
+      },
+      {
+        "id": "IoT_Standardized_Architecture",
+        "name": "The oneM2M IoT Standardized Architecture",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "IoT_Data_Management",
+        "name": "IoT Data Management and Compute Stack",
+        "val": 5,
+        "bloom": "Analyze",
+        "color": "#fb6a4a"
+      },
+      {
+        "id": "Fog_Computing",
+        "name": "Fog Computing",
+        "val": 2,
+        "bloom": "Apply",
+        "color": "#fdd0a2"
+      },
+      {
+        "id": "Things_in_IoT",
+        "name": "Things in IoT",
+        "val": 10,
+        "bloom": "Remember",
+        "color": "#3182bd"
+      },
+      {
+        "id": "Sensors_Transducers",
+        "name": "Sensors/Transducers",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Actuators",
+        "name": "Actuators",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Smart_Object",
+        "name": "Smart Object",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Sensor_Networks",
+        "name": "Sensor Networks",
+        "val": 5,
+        "bloom": "Analyze",
+        "color": "#fb6a4a"
+      },
+      {
+        "id": "IoT_Technologies",
+        "name": "Enabling IoT Technologies",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "IoT_Functional_Stack",
+        "name": "The Core IoT Functional Stack",
+        "val": 10,
+        "bloom": "Remember",
+        "color": "#3182bd"
+      },
+      {
+        "id": "Things_Layer",
+        "name": "Layer 1 \u2013 Things: Sensors and Actuators Layer",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Communications_Network_Layer",
+        "name": "Layer 2 \u2013 Communications Network Layer",
+        "val": 5,
+        "bloom": "Analyze",
+        "color": "#fb6a4a"
+      },
+      {
+        "id": "Applications_Analytics_Layer",
+        "name": "Layer 3 \u2013 Applications and Analytics Layer",
+        "val": 5,
+        "bloom": "Evaluate",
+        "color": "#de2d26"
+      },
+      {
+        "id": "Application_Protocols",
+        "name": "Application Protocols for IoT",
+        "val": 10,
+        "bloom": "Remember",
+        "color": "#3182bd"
+      },
+      {
+        "id": "Transport_Layer",
+        "name": "The Transport Layer",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "IoT_Application_Transport",
+        "name": "IoT Application Transport Methods",
+        "val": 5,
+        "bloom": "Apply",
+        "color": "#fdd0a2"
+      },
+      {
+        "id": "SCADA",
+        "name": "SCADA",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Domain_Specific_IoTs",
+        "name": "Domain Specific IoTs",
+        "val": 10,
+        "bloom": "Remember",
+        "color": "#3182bd"
+      },
+      {
+        "id": "Home_Automation",
+        "name": "Home Automation",
+        "val": 5,
+        "bloom": "Apply",
+        "color": "#fdd0a2"
+      },
+      {
+        "id": "Create_IoT",
+        "name": "Create your own IoT",
+        "val": 10,
+        "bloom": "Create",
+        "color": "#756bb1"
+      },
+      {
+        "id": "IoT_Hardware",
+        "name": "IoT Hardware",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "IoT_Software",
+        "name": "IoT Software",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      }
+    ],
+    "links": [
+      {
+        "source": "IoT_Module",
+        "target": "IoT_Definition"
+      },
+      {
+        "source": "IoT_Module",
+        "target": "IoT_Impact"
+      },
+      {
+        "source": "IoT_Impact",
+        "target": "Connected_Roadways"
+      },
+      {
+        "source": "IoT_Impact",
+        "target": "Smart_Connected_Buildings"
+      },
+      {
+        "source": "IoT_Module",
+        "target": "IoT_Standardized_Architecture"
+      },
+      {
+        "source": "IoT_Module",
+        "target": "IoT_Data_Management"
+      },
+      {
+        "source": "IoT_Data_Management",
+        "target": "Fog_Computing"
+      },
+      {
+        "source": "Things_in_IoT",
+        "target": "Sensors_Transducers"
+      },
+      {
+        "source": "Things_in_IoT",
+        "target": "Actuators"
+      },
+      {
+        "source": "Things_in_IoT",
+        "target": "Smart_Object"
+      },
+      {
+        "source": "Things_in_IoT",
+        "target": "Sensor_Networks"
+      },
+      {
+        "source": "IoT_Technologies",
+        "target": "Sensor_Networks"
+      },
+      {
+        "source": "IoT_Functional_Stack",
+        "target": "Things_Layer"
+      },
+      {
+        "source": "IoT_Functional_Stack",
+        "target": "Communications_Network_Layer"
+      },
+      {
+        "source": "IoT_Functional_Stack",
+        "target": "Applications_Analytics_Layer"
+      },
+      {
+        "source": "Application_Protocols",
+        "target": "Transport_Layer"
+      },
+      {
+        "source": "Application_Protocols",
+        "target": "IoT_Application_Transport"
+      },
+      {
+        "source": "Application_Protocols",
+        "target": "SCADA"
+      },
+      {
+        "source": "Domain_Specific_IoTs",
+        "target": "Home_Automation"
+      },
+      {
+        "source": "Create_IoT",
+        "target": "IoT_Hardware"
+      },
+      {
+        "source": "Create_IoT",
+        "target": "IoT_Software"
+      }
+    ]
+  }
+}

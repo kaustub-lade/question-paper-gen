@@ -1,0 +1,87 @@
+{
+  "id": "2f80db5a-a0df-4dff-97c7-9c2fe724de42",
+  "title": "syllabus.png",
+  "created_at": "2026-03-30T10:21:56.021272",
+  "updated_at": "2026-03-30T10:21:56.021272",
+  "api_key": "",
+  "analysis_data": {
+    "default_allocation": {
+      "Data Collection & Sampling Methods": 1,
+      "Introduction to Multiple Linear Regression": 1,
+      "Introduction to Regression": 1,
+      "Introduction to Statistics": 1,
+      "Statistical inference": 2,
+      "Tests of hypotheses": 1
+    },
+    "extracted_header": "**TE/CMPN/Sem-VI (C-2019)/Dec-2022**\n\nQuantitative Analysis (DLOC) \nDepartment of Computer Science and Engineering \nSemester VI \nDecember 2022",
+    "frequency": {
+      "Data Collection & Sampling Methods": 5,
+      "Introduction to Multiple Linear Regression": 1,
+      "Introduction to Regression": 2,
+      "Introduction to Statistics": 5,
+      "Statistical inference": 7
+    },
+    "paper_pattern": null,
+    "priority_scores": {
+      "Data Collection & Sampling Methods": 0.736,
+      "Introduction to Multiple Linear Regression": 0.657,
+      "Introduction to Regression": 0.714,
+      "Introduction to Statistics": 0.736,
+      "Statistical inference": 0.85,
+      "Tests of hypotheses": 0.375
+    },
+    "pyq_table_density": 0.2717,
+    "pyq_use_tables": true,
+    "syllabus_topics": {
+      "Data Collection & Sampling Methods": 6,
+      "Introduction to Multiple Linear Regression": 8,
+      "Introduction to Regression": 8,
+      "Introduction to Statistics": 6,
+      "Statistical inference": 6,
+      "Tests of hypotheses": 5
+    }
+  },
+  "pattern": {
+    "Q1": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q2": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q3": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q4": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q5": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    }
+  },
+  "syllabus_text": "Module  | Content  | Hrs\n---------|----------|-----\n**1**    | **Introduction to Statistics** | **6**\nFunctions – Importance – Uses and Limitations of Statistics. Statistical data- Classification, Tabulation, Diagrammatic & Graphic representation of data\n**2**    | **Data Collection & Sampling Methods** | **6**\nPrimary & Secondary data, Sources of data, Methods of collecting data. Sampling – Census & Sample methods –Methods of sampling, Probability Sampling and Non-Probability Sampling.\n**3**    | **Introduction to Regression** | **8**\nMathematical and Statistical Equation – Meaning of Intercept and Slope – Error term – Measure for Model Fit –R2 – MAE – MAPE.\n**4**    | **Introduction to Multiple Linear Regression** | **8**\nMultiple Linear Regression Model, Partial Regression Coefficients, Testing Significance overall significance of Overall fit of the model, Testing for Individual Regression Coefficients\n**5**    | **Statistical inference** | **6**\nRandom sample -Parametric point estimation unbiasedness and consistence - method of moments and method of maximum likelihood.\n**6**    | **Tests of hypotheses** | **5**\nNull and Alternative hypotheses. Types of errors. Neyman-Pearson lemma- MP and UMP tests.",
+  "pyq_count": 4,
+  "topic_count": 6,
+  "topics": {
+    "Data Collection & Sampling Methods": 6,
+    "Introduction to Multiple Linear Regression": 8,
+    "Introduction to Regression": 8,
+    "Introduction to Statistics": 6,
+    "Statistical inference": 6,
+    "Tests of hypotheses": 5
+  }
+}

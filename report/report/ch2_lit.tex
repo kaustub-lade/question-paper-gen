@@ -1,0 +1,66 @@
+\section{Literature Survey}
+
+\subsection{Survey of Existing Systems}
+Question paper generation approaches in practice can be grouped into the following categories, as observed in recent studies on NLP, LLMs, and ML-based methods \cite{ref1,ref2,ref3,ref4,ref5}:
+\begin{itemize}[leftmargin=1.2cm]
+\item \textbf{Manual Template-Based Systems}: Faculty fills predefined formats manually.
+\item \textbf{LMS Quiz Builders}: Useful for objective quizzes but often weak for complete descriptive paper formats.
+\item \textbf{Rule-Based Generators}: Depend heavily on keyword mapping and fixed templates.
+\item \textbf{LLM-Based Assistants}: Better linguistic quality but require strong prompt design and validation layers.
+\end{itemize}
+
+Manual systems remain common because they are simple and familiar, but they scale poorly when papers need frequent redesign or when multiple faculty members must produce papers to the same standard. Their main weakness is that consistency depends entirely on the individual setter. Even if the content is academically correct, the balance of marks and topic distribution can vary noticeably between drafts.
+
+LMS-based tools improve convenience for quizzes, but they are usually optimized for objective testing rather than full university-style question papers. The structure in such systems is often rigid, which makes it hard to create papers with sections, internal choices, and descriptive answers. For that reason, they are not sufficient for the type of output required in this mini project.
+
+Recent LLM-based systems show greater flexibility and better natural-language quality. However, without a control layer, they can produce inconsistent patterns or uneven question difficulty. This is why a hybrid design is more appropriate here: the model contributes language generation, while the application logic enforces structural boundaries.
+
+\begin{table}[H]
+\centering
+\caption{Comparison of Existing Approaches}
+\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.5cm} >{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}p{4.0cm}}
+\toprule
+\textbf{Approach} & \textbf{Pattern Flexibility} & \textbf{Topic Balancing} & \textbf{Limitation} \\
+\midrule
+Manual Drafting & Medium & Low & High time effort, inconsistency \\
+LMS Quiz Tools & Low to Medium & Low & Mostly objective format \\
+Rule-Based Generators & Medium & Medium & Hard to maintain for new schemes \\
+LLM-Only Prompting & High & Medium & Needs robust validation and structure control \\
+This Project (Hybrid) & High & High & API and model dependency \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Limitations in Existing Methods / Research Gap}
+The main gap identified for departmental mini-project context is the lack of a practical hybrid system that combines:
+\begin{itemize}[leftmargin=1.2cm]
+\item deterministic structure controls,
+\item historical topic weighting,
+\item conversational refinement,
+\item and polished PDF export for direct exam workflow.
+\end{itemize}
+
+Most available systems solve either generation quality or formatting, but not both together in a usable end-to-end flow \cite{ref2,ref3,ref5}.
+
+The gap is not just technical; it is also workflow-related. In practice, a question paper setter wants one system that can accept a syllabus, inspect recent questions, suggest a paper pattern, and then export a ready-to-print document. Existing tools often stop at one of those stages. They may provide generation but not formatting, or formatting but not analysis.
+
+Another gap is traceability. The setter should be able to understand why a topic received higher weight or why a section was generated in a particular style. That expectation is especially important in academic settings, where transparency and reviewability matter as much as raw automation.
+
+The present project addresses the gap by combining analysis, scoring, generation, and PDF export in a single flow. The report should therefore present the system as a practical bridge between conventional manual drafting and more advanced model-assisted generation.
+
+\subsection{Mini Project Contribution}
+The present repository contributes the following practical improvements:
+\begin{itemize}[leftmargin=1.2cm]
+\item LLM-assisted syllabus parsing with fallback logic.
+\item PYQ-driven frequency analysis integrated with normalized weighting.
+\item Pattern-first generation mode and topic-allocation mode.
+\item Chat-driven pattern editing through a JSON action protocol.
+\item Downloadable PDF output with header refinement and logo support.
+\item React-based studio interface for blueprint and preview interaction.
+\end{itemize}
+
+The contribution is best understood as a controlled hybrid pipeline. It does not attempt to replace the examiner. Instead, it reduces repetitive drafting work while keeping the human in charge of approval, editing, and final export. That balance is important because university exam content still requires judgment that should not be fully automated.
+
+The repository also contributes an implementation pattern that is easy to extend. The backend services are separated by concern, so each stage can be improved independently. For example, the syllabus parser can be refined without changing the PDF maker, and the studio interface can evolve without changing the classification workflow.
+

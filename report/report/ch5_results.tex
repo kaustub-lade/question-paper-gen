@@ -1,0 +1,61 @@
+\section{Results, Discussion, and Future Work}
+
+\subsection{Results and Discussion}
+The implemented system successfully executes a complete workflow from analysis to final question paper export. Its design aligns with directions reported in recent automated question-generation literature \cite{ref1,ref2,ref4}. Based on source implementation, the following functional outcomes are achieved:
+\begin{itemize}[leftmargin=1.2cm]
+\item Extraction of syllabus topics and teaching hours.
+\item Priority score computation combining syllabus weight and PYQ trend signals.
+\item Pattern-aware question generation with section metadata handling.
+\item Interactive conversational edits to paper pattern in studio mode.
+\item PDF output generation with custom header content and image insertion.
+\end{itemize}
+
+The system is not limited to one input format. If the syllabus is available, the analyzer can extract topic weights. If previous papers are available, the frequency layer can influence priority. If a reference paper is available, the pattern extractor can infer a section structure. That flexibility is a practical strength because academic workflows rarely arrive in a perfect standardized form.
+
+From an implementation perspective, the generation process is easier to reason about because the generated paper is built from prepared analysis data rather than from an unconstrained prompt alone.
+
+\begin{table}[H]
+\centering
+\caption{Feature Validation Summary}
+\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{5cm} >{\raggedright\arraybackslash}p{3cm} >{\raggedright\arraybackslash}p{5cm}}
+\toprule
+\textbf{Feature} & \textbf{Status} & \textbf{Evidence in Repository} \\
+\midrule
+Syllabus Parsing & Implemented & analyzer.py parse and clean flow \\
+PYQ-based Frequency Logic & Implemented & analyzer.py question classification loop \\
+Pattern Extraction from Reference & Implemented & analyzer.py extract\_paper\_pattern \\
+Chat-based Pattern Update & Implemented & chat\_agent.py JSON action contract \\
+PDF Export with Header Controls & Implemented & pdf\_maker.py and /api/download-pdf \\
+React Studio for Interaction & Implemented & StudioPage.jsx and UploadPage.jsx \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Current Limitations}
+Despite successful implementation, the current version has practical limitations:
+\begin{itemize}[leftmargin=1.2cm]
+\item Topic classification from PYQs is token-intensive due to per-question model calls.
+\item Strict output quality depends on prompt quality and model consistency.
+\item No formal authentication/authorization layer for production multi-user access.
+\item Evaluation metrics are not yet automated.
+\item Some hardcoded deployment assumptions are present in frontend API configuration.
+\end{itemize}
+
+These limitations are acceptable for the current submission but should be acknowledged honestly in the report.
+
+\subsection{Conclusion}
+This mini project demonstrates a feasible and useful AI-assisted approach to question paper generation. The solution is not limited to raw generation; it integrates analysis, structural controls, conversational refinement, and print-ready output in one cohesive workflow. The repository architecture indicates strong extensibility and can serve as a foundation for a full institutional exam support platform.
+
+\subsection{Future Work}
+\begin{itemize}[leftmargin=1.2cm]
+\item Add teacher authentication and secure project/user isolation.
+\item Implement model-agnostic provider abstraction for reliability and cost control.
+\item Introduce rubric-level validation of cognitive difficulty distribution.
+\item Add multilingual question generation and translation support.
+\item Build analytics dashboard for topic coverage and exam quality trend monitoring.
+\item Add auto-generated moderation checklist before final export.
+\end{itemize}
+
+The project already has a strong base for expansion because the services are modular. That means future improvements can be introduced one layer at a time instead of requiring a rewrite.
+

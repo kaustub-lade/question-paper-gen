@@ -1,0 +1,95 @@
+{
+  "id": "21ab32ba-52d3-4cd1-aeab-926bfbe9be37",
+  "title": "CSS syllabus.png",
+  "created_at": "2026-03-12T13:43:49.639883",
+  "updated_at": "2026-03-12T13:43:49.639883",
+  "api_key": "",
+  "analysis_data": {
+    "default_allocation": {
+      "Authentication Protocols & Digital Signature Schemes": 1,
+      "Buffer Overflow, malicious Programs": 1,
+      "Cryptographic Hash Functions": 1,
+      "Digital Signature": 1,
+      "Introduction - Number Theory and Basic Cryptography": 1,
+      "Network Security": 1,
+      "Network Security and Applications": 2,
+      "Symmetric and Asymmetric key Cryptography and key Management": 2,
+      "User Authentication, Entity Authentication": 1
+    },
+    "extracted_header": "**Exam Header Information**\n\nCollege/University Name: \nDepartment: \nExam Name: \nSession/Year:",
+    "frequency": {
+      "Digital Signature": 1,
+      "Network Security and Applications": 4,
+      "Symmetric and Asymmetric key Cryptography and key Management": 1
+    },
+    "paper_pattern": null,
+    "priority_scores": {
+      "Authentication Protocols & Digital Signature Schemes": 0.273,
+      "Buffer Overflow, malicious Programs": 0.164,
+      "Cryptographic Hash Functions": 0.164,
+      "Digital Signature": 0.373,
+      "Introduction - Number Theory and Basic Cryptography": 0.436,
+      "Network Security": 0.164,
+      "Network Security and Applications": 0.891,
+      "Symmetric and Asymmetric key Cryptography and key Management": 0.7,
+      "User Authentication, Entity Authentication": 0.273
+    },
+    "syllabus_topics": {
+      "Authentication Protocols & Digital Signature Schemes": 5,
+      "Buffer Overflow, malicious Programs": 3,
+      "Cryptographic Hash Functions": 3,
+      "Digital Signature": 5,
+      "Introduction - Number Theory and Basic Cryptography": 8,
+      "Network Security": 3,
+      "Network Security and Applications": 9,
+      "Symmetric and Asymmetric key Cryptography and key Management": 11,
+      "User Authentication, Entity Authentication": 5
+    }
+  },
+  "pattern": {
+    "Q1": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q2": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q3": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q4": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q5": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    }
+  },
+  "syllabus_text": "Module Content Hrs\n1 Introduction - Number Theory and Basic Cryptography 8\n1.1 | Security Goals, Attacks, Services and Mechanisms, Techniques. Modular\nArithmetic: Euclidean Algorithm, Fermat's and Euler's theorem\n1.2] Classical Encryption techniques, Symmetric cipher model, mono-\nalphabetic and polyalphabetic substitution techniques: Vigenere cipher,\nplayfair cipher, Hill cipher, transposition techniques: keyed and keyless\ntransposition ciphers\n2 ymmetric and Asymmetric key Cryptography and key Management | 11\n2.1 | Block cipher principles, block cipher modes of operation, DES,\nDouble DES, Triple DES, Advanced Encryption Standard (AES), Stream\nCiphers: RC4 algorithm,\n2.2 | Public key cryptography: Principles of public key cryptosystems- The\nRSA Cryptosystem, The knapsack cryptosystem\n2.3 Symmetric Key Distribution: KDC, Needham-schroeder protocol\nKerberos: Kerberos Authentication protocol, Symmetric key agreement:\nDiffie Hellman, Public key Distribution: Digital Certificate: X.509, PKI\n3 Cryptographic Hash Functions 3\n3.1 [Cryptographic hash functions, Properties of secure hash function, MDS,\nSHA-1, MAC, HMAC, CMAC.\n4 Authentication Protocols & Digital Signature Schemes 5\n\n41\n\nUser Authentication, Entity Authentication: Password Base, Challenge\nResponse Based\n\n4.2 | Digital Signature, Attacks on Digital Signature, Digital Signature Scheme:\nRSA\n5 Network Security and Applications 9\n5.1 | Network security basics: TCP/IP vulnerabilities (Layer wise), Network\nAttacks: Packet Sniffing, ARP spoofing, port scanning, IP spoofing\n5.2| Denial of Service: DOS attacks, ICMP flood, SYN flood, UDP flood,\nDistributed Denial of Service\n5.3 |Internet Security Protocols: PGP, SSL, IPSEC. Network security: IDS,\nFirewalls\n6 jem Security 3\n\n6.1\n\nBuffer Overflow, malicious Programs: Worms and Viruses, SQL injection",
+  "pyq_count": 2,
+  "topic_count": 9,
+  "topics": {
+    "Authentication Protocols & Digital Signature Schemes": 5,
+    "Buffer Overflow, malicious Programs": 3,
+    "Cryptographic Hash Functions": 3,
+    "Digital Signature": 5,
+    "Introduction - Number Theory and Basic Cryptography": 8,
+    "Network Security": 3,
+    "Network Security and Applications": 9,
+    "Symmetric and Asymmetric key Cryptography and key Management": 11,
+    "User Authentication, Entity Authentication": 5
+  }
+}

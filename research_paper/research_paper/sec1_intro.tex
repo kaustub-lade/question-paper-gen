@@ -1,0 +1,19 @@
+\section{Introduction}
+Conducting academic evaluations is a core pillar of high-quality education. The ultimate objective of an examination paper is to test students across different cognitive levels (e.g., as defined in Bloom's Taxonomy) while maintaining a balanced representation of the official syllabus. Traditionally, this responsibility falls on university professors and course coordinators who must manually analyze the course syllabus, reference textbooks, and a corpus of previous year question papers (PYQs). 
+
+However, manual paper design is prone to several challenges:
+\begin{enumerate}
+    \item \textbf{Cognitive Biases:} Question setters frequently overemphasize topics of personal interest or repeat recent questions, neglecting other critical syllabus areas.
+    \item \textbf{Syllabus Ingestion Overhead:} Syllabi are often distributed as scanned paper copies, low-resolution PDFs, or images, requiring tedious manual re-typing.
+    \item \textbf{Difficulty and Style Mismatch:} Ensuring that a paper strictly adheres to standard patterns (e.g., Mumbai University End Semester Examination) while maintaining target difficulty levels (Easy, Medium, Hard) and question styles (Conceptual vs. Analytical) is difficult to calibrate manually.
+\end{enumerate}
+
+To overcome these constraints, we propose an AI-powered, full-stack \textbf{Question Paper Generator with OCR Support}. The platform utilizes cloud-hosted Vision-Language Models (VLMs) to perform ultra-accurate text extraction on scanned syllabus images and PDFs. Once the syllabus is parsed into discrete units and learning hours, the system parses historical PYQ documents. A hybrid prioritization algorithm maps the historical importance of topics against the formal instructional hours to generate an optimized question distribution matrix. Finally, state-of-the-art Large Language Models (LLMs) generate standard, clean, and curriculum-aligned question structures, complete with sub-questions, data tables, and mark configurations.
+
+The primary contributions of this paper are:
+\begin{itemize}
+    \item A robust multimodal pipeline that processes both clean text and scanned visual inputs (PNG, JPG, PDF) to digitize educational syllabi.
+    \item A mathematical priority-allocation model balancing formal syllabus weightage (teaching hours) and actual PYQ topic frequency.
+    \item An LLM post-processing pipeline that parses raw model outputs, validates JSON structures, filters out AI hallucinations (such as inline answers or JSON code fences), and formats high-quality markdown tables and sub-questions.
+    \item A modern glassmorphic web application offering real-time conversational controls, exam templates, and dynamic PDF compilation.
+\end{itemize}

@@ -1,0 +1,49 @@
+\section{Introduction}
+
+\subsection{Introduction}
+Question paper setting is traditionally manual, repetitive, and sensitive to quality variation across faculty members and exam cycles. Prior research has shown sustained interest in NLP- and LLM-based automation for this task \cite{ref1,ref2}. This project builds a practical AI-assisted workflow that transforms syllabus text and previous year question papers into a structured, downloadable question paper. The repository demonstrates both rapid prototyping and production-oriented architecture through multiple implementations: a Streamlit-based prototype and a Flask + React deployment-oriented stack.
+
+The reason this problem is important is that the quality of a question paper affects assessment fairness, difficulty balance, and syllabus coverage. If the paper is drafted manually under time pressure, repeated mistakes often occur in mark distribution, topic sampling, and section design. The proposed system addresses this by introducing a measurable pipeline that first analyzes the inputs and then generates questions in a controlled manner.
+
+The codebase also reflects a useful real-world development pattern. A lightweight prototype exists for experimentation, while a more structured API-based implementation handles the production workflow. This makes the project suitable for both demonstration and deployment because the same idea can be validated quickly in one interface and then operationalized in another.
+
+\subsection{Motivation}
+The project is motivated by the following institutional and operational challenges, aligned with trends reported in recent ML-driven and question-generation studies \cite{ref3,ref5}:
+\begin{itemize}[leftmargin=1.2cm]
+\item Manual effort in balancing marks, topic coverage, and difficulty.
+\item Inconsistent paper patterns when drafting is done under time constraints.
+\item Difficulty in quickly adapting to custom section formats (for example, MU-style or reference-based patterns).
+\item Need for faster generation with human-in-the-loop control for final editorial quality.
+\end{itemize}
+
+In addition to the practical concerns above, the project also responds to the need for repeatable academic workflows. A faculty member should be able to upload the same inputs and obtain a similar quality outcome without rebuilding the entire paper from scratch each time. That repeatability is useful during mid-semester assessments, internal exams, and end-semester preparation.
+
+Another motivation is maintainability. The repository is not a one-off script; it is organized into services, interfaces, and document generation layers. That separation makes it easier to add new section styles, improve prompt design, or replace the model backend later without rewriting the entire application.
+
+\subsection{Problem Statement \& Objectives}
+\textbf{Problem Statement:} Design and implement an AI-based question paper generator that can ingest syllabus and PYQs, infer topic importance, support pattern-driven question generation, and export institution-ready papers in a standard format.
+
+\textbf{Primary Objectives:}
+\begin{itemize}[leftmargin=1.2cm]
+\item Build an end-to-end pipeline from analysis to generated paper and PDF download.
+\item Implement topic prioritization by combining syllabus hours and PYQ frequency.
+\item Support interactive pattern editing using a conversational AI assistant.
+\item Provide a web UI that allows faculty-friendly upload, review, preview, and export.
+\item Keep the architecture modular for future enhancements such as multi-model support.
+\end{itemize}
+
+The problem statement is intentionally framed to support a realistic academic workflow rather than a toy demo. The system must not only produce text, but also preserve structure, sectioning, mark allocation, and the familiar look and feel of a university-style question paper. That requirement is why the backend contains both generation logic and PDF formatting support.
+
+The objectives were selected to keep the system usable within a mini project scope while still leaving enough room for expansion. Topic prioritization, interactive pattern editing, and export support form the minimum complete loop. Once those work reliably, additional features such as difficulty calibration, chapter-wise balancing, and institution-specific branding can be added with much less friction.
+
+\subsection{Organization of the Report}
+This report is organized as follows:
+\begin{itemize}[leftmargin=1.2cm]
+\item Chapter 2 presents literature survey and gap analysis.
+\item Chapter 3 explains the proposed architecture and design methods.
+\item Chapter 4 provides implementation details based on the repository.
+\item Chapter 5 discusses results, limitations, and future work.
+\end{itemize}
+
+The structure is arranged to move from motivation to evidence, then to design and implementation, and finally to evaluation. That progression is useful for examiners because it mirrors the way a system is typically assessed: first the problem, then the gap, then the solution, and finally the extent to which the solution works.
+

@@ -1,0 +1,1 @@
+Store your Hugging Face token in a local environment variable or private `.env` file.

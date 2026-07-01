@@ -1,0 +1,49 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{url}
+
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+\begin{document}
+
+\title{An Intelligent AI-Driven Examination Question Paper Generator using Multimodal OCR and Large Language Models}
+
+\author{\IEEEauthorblockN{Kaustub Lade}
+\IEEEauthorblockA{\textit{Department of Computer Engineering} \\
+\textit{St. Francis Institute of Technology}\\
+Mumbai, India \\
+kaustub.lade@sfit.ac.in}
+\and
+\IEEEauthorblockN{Arfa Shaikh}
+\IEEEauthorblockA{\textit{Department of Computer Engineering} \\
+\textit{St. Francis Institute of Technology}\\
+Mumbai, India \\
+arfa.shaikh@sfit.ac.in}
+}
+
+\maketitle
+
+\begin{abstract}
+Designing balanced and comprehensive university examination question papers is a time-consuming and cognitively demanding administrative task. Standard manual paper-setting methods often suffer from cognitive biases, unequal topic distribution, mismatch with historical weightage, and formatting discrepancies. This paper presents an intelligent, end-to-end framework that automates and optimizes the question paper generation pipeline. The system incorporates Multimodal Optical Character Recognition (OCR) using advanced Vision-Language Models (VLMs) to digitize scanned syllabus documents, an LLM-based categorization engine to analyze Previous Year Questions (PYQs), and a novel hybrid priority-allocation algorithm. By computing a Priority Score that mathematically balances formal syllabus teaching hours (60\%) and historical exam question frequency (40\%), the system ensures rigorous curriculum alignment. Furthermore, the platform automatically deduces exam formats, filters out model artifacts, structures complex sub-questions with corresponding marks, and exports the final output into professional, print-ready PDF formats. A modern CSS Glassmorphic user interface provides educators with an interactive studio and a real-time conversational agent for dynamic customizations, establishing a robust paradigm for automated academic evaluation.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Large Language Models, Vision-Language Models, Optical Character Recognition, Curriculum Alignment, Automated Question Generation, Flask, React.
+\end{IEEEkeywords}
+
+\input{sec1_intro.tex}
+\input{sec2_related.tex}
+\input{sec3_proposed.tex}
+\input{sec4_implementation.tex}
+\input{sec5_results.tex}
+\input{sec6_conclusion.tex}
+\input{references.tex}
+
+\end{document}

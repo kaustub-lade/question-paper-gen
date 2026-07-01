@@ -1,0 +1,86 @@
+{
+  "id": "b041ccc3-6e65-4ffa-b0ff-00b6050a3e48",
+  "title": "syllabus.png",
+  "created_at": "2026-03-12T15:08:35.591948",
+  "updated_at": "2026-03-12T15:08:35.591948",
+  "api_key": "",
+  "analysis_data": {
+    "default_allocation": {
+      "Data Collection & Sampling Methods": 2,
+      "Introduction to Multiple Linear Regression": 1,
+      "Introduction to Regression": 1,
+      "Introduction to Statistics": 1,
+      "Statistical inference": 2,
+      "Tests of hypotheses": 1
+    },
+    "extracted_header": "**Exam Header Information**\n\nDLOC\nQuantitative Analysis\nSem-est C2013\nDec-2029",
+    "frequency": {
+      "Data Collection & Sampling Methods": 6,
+      "Introduction to Regression": 4,
+      "Introduction to Statistics": 3,
+      "Statistical inference": 6
+    },
+    "paper_pattern": null,
+    "priority_scores": {
+      "Data Collection & Sampling Methods": 1,
+      "Introduction to Multiple Linear Regression": 0.6,
+      "Introduction to Regression": 0.867,
+      "Introduction to Statistics": 0.8,
+      "Statistical inference": 1,
+      "Tests of hypotheses": 0.6
+    },
+    "pyq_table_density": 0.0333,
+    "pyq_use_tables": true,
+    "syllabus_topics": {
+      "Data Collection & Sampling Methods": 10,
+      "Introduction to Multiple Linear Regression": 10,
+      "Introduction to Regression": 10,
+      "Introduction to Statistics": 10,
+      "Statistical inference": 10,
+      "Tests of hypotheses": 10
+    }
+  },
+  "pattern": {
+    "Q1": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q2": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q3": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q4": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q5": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    }
+  },
+  "syllabus_text": "Module\n\nContent\n\nIntroduction to Statistics\n\nFunctions — Importance — Uses and Limitations of Statistics. Statistical data—\nClassification, Tabulation, Diagrammatic & Graphic representation of data\n\nData Collection & Sampling Methods\n\nPrimary & Secondary data, Sources of data, Methods of collecting data.\nSampling — Census & Sample methods Methods of sampling, Probability\nSampling and Non-Probability Sampling.\n\nIntroduction to Regression\n\nMathematical and Statistical Equation — Meaning of Intercept and Slope —\nError term — Measure for Model Fit-R2—- MAE— MAPE.\n\nIntroduction to Multiple Linear Regression\n\nMultiple Linear Regression Model, Partial Regression Coefficients, Testing\nSignificance overall significance of Overall fit of the model, Testing for\nIndividual Regression Coefficients\n\nStatistical inference\n\nRandom sample -Parametric point estimation unbiasedness and consistence\n- method of moments and method of maximum likelihood.\n\nTests of hypotheses\n\nNull and Alternative hypotheses. Types of errors. Neyman-Pearson lemma-\nMP and UMP tests.",
+  "pyq_count": 4,
+  "topic_count": 6,
+  "topics": {
+    "Data Collection & Sampling Methods": 10,
+    "Introduction to Multiple Linear Regression": 10,
+    "Introduction to Regression": 10,
+    "Introduction to Statistics": 10,
+    "Statistical inference": 10,
+    "Tests of hypotheses": 10
+  }
+}

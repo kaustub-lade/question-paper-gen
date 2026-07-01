@@ -1,0 +1,112 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{times}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{tocloft}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{xcolor}
+\usepackage{ragged2e}
+\usepackage{xparse}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\onehalfspacing
+\justifying
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{2}
+\titleformat{\section}
+	{\normalfont\Large\bfseries}
+	{\thesection.}{1em}{}
+\titleformat{\subsection}
+	{\normalfont\large\bfseries}
+	{\thesubsection.}{1em}{}
+\titleformat{\subsubsection}
+	{\normalfont\normalsize\bfseries}
+	{\thesubsubsection.}{1em}{}
+\let\oldsection\section
+\RenewDocumentCommand{\section}{sm}{\clearpage\IfBooleanTF{#1}{\oldsection*{#2}}{\oldsection{#2}}}
+\hypersetup{colorlinks=true, linkcolor=black, urlcolor=blue, citecolor=black}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\contentsname}{Contents}
+
+% ------------------ Fill these details ------------------
+\newcommand{\ProjectTitle}{AutoGen}
+\newcommand{\ProjectSubtitle}{An AI-Powered Question Paper Generator}
+\newcommand{\DegreeName}{BACHELOR OF ENGINEERING IN COMPUTER ENGINEERING}
+
+\newcommand{\StudentOne}{Kaustub Lade}
+\newcommand{\RollOne}{63}
+\newcommand{\StudentTwo}{Arfa Shaikh}
+\newcommand{\RollTwo}{64}
+
+\newcommand{\SupervisorName}{Ms. Varsha Nagpurkar}
+\newcommand{\HODName}{Prof. HOD Dakshata Panchal}
+\newcommand{\PrincipalName}{Prof. Deepak Jayaswal}
+\newcommand{\AcademicYear}{AY 2025-2026}
+% -------------------------------------------------------
+
+\begin{document}
+\pagestyle{empty}
+
+% ------------------ Title Page ------------------
+\begin{titlepage}
+\thispagestyle{empty}
+\centering
+
+\vspace*{0.8cm}
+{\LARGE \textbf{\ProjectTitle} \par}
+\vspace{0.3cm}
+{\Large \textbf{\ProjectSubtitle} \par}
+
+\vspace{1.0cm}
+Submitted in partial fulfillment of the requirements of the degree\par
+\vspace{0.35cm}
+{\Large \textbf{\DegreeName} \par}
+
+\vspace{1.0cm}
+By\par
+\vspace{0.4cm}
+\begin{tabular}{@{}p{0.52\textwidth}p{0.24\textwidth}@{}}
+\textbf{\StudentOne} & \textbf{Roll No: \RollOne} \\
+\textbf{\StudentTwo} & \textbf{Roll No: \RollTwo} \\
+\end{tabular}
+
+\vspace{0.9cm}
+Supervisor\par
+\textbf{\SupervisorName}\par
+
+\vspace{0.7cm}
+\includegraphics[width=0.74\textwidth]{../../sfit header.png}
+
+\vspace{0.8cm}
+\textbf{Department of Computer Engineering}\\
+\textbf{(\AcademicYear)}
+
+\vfill
+\end{titlepage}
+
+\input{frontmatter.tex}
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+\input{ch1_intro.tex}
+\input{ch2_lit.tex}
+\input{ch3_proposed.tex}
+\input{ch4_implementation.tex}
+\input{ch5_results.tex}
+\input{references.tex}
+
+\end{document}

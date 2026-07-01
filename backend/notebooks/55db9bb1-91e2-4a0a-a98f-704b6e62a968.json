@@ -1,0 +1,380 @@
+{
+  "id": "55db9bb1-91e2-4a0a-a98f-704b6e62a968",
+  "title": "syllabus.png",
+  "created_at": "2026-04-30T11:17:08.569364",
+  "updated_at": "2026-04-30T11:17:08.569364",
+  "api_key": "",
+  "analysis_data": {
+    "default_allocation": {
+      "Data Collection & Sampling Methods": 1,
+      "Introduction to Multiple Linear Regression": 1,
+      "Introduction to Regression": 1,
+      "Introduction to Statistics": 1,
+      "Statistical inference": 2,
+      "Tests of hypotheses": 1
+    },
+    "extracted_header": "**TE/CMPN/Sem-VI (C-2019)/Dec-2022**\n\nQuantitative Analysis (DLOC)",
+    "frequency": {
+      "Data Collection & Sampling Methods": 6,
+      "Introduction to Multiple Linear Regression": 1,
+      "Introduction to Regression": 3,
+      "Introduction to Statistics": 6,
+      "Statistical inference": 7
+    },
+    "paper_pattern": null,
+    "priority_scores": {
+      "Data Collection & Sampling Methods": 0.793,
+      "Introduction to Multiple Linear Regression": 0.657,
+      "Introduction to Regression": 0.771,
+      "Introduction to Statistics": 0.793,
+      "Statistical inference": 0.85,
+      "Tests of hypotheses": 0.375
+    },
+    "pyq_table_density": 0.2017,
+    "pyq_texts": [
+      "The text in the image is as follows:\n\nPaper / Subject Code: 89287 / Quantitative Analysis (DLOC)\nTE/CMPN/Sem-VI (C-2019)/Dec-2022\n\n(3 Hours)\nTotal Marks 80\n\nNB\n1) Question number 1 is compulsory\n2) Attempt any three out of the remaining five questions.\n3) Assume suitable data if necessary and justify the assumptions.\n4) Figures to the right indicate full marks\n\nQ1 \na) Explain Bar chart with following example:\nEx. The following table shows the number of books of different subject in library.\n\n| Subject | Phy. | Chem. | Bio. | Hist. | Gio. | Eng. | Math. | Comp |\n|---------|------|-------|------|-------|------|------|-------|------|\n| No. of Books | 100  | 125   | 75   | 75    | 50   | 200  | 250   | 175  |\n\nb) Equations of the two lines of regression are: x + 6y =6 and 3x + 2y =10 \nFind :\ni) mean of x and mean of y\nii) regression coefficients byx and bxy\niii) Correlation coefficient between x and y\n\nc) In a certain trivariate distribution: r12 = 0.7, r23=r31 =0.6 find The partial correlation coefficient r12.3 \n\nd) A survey conducted over the last 25 years indicated that in 10 years the winter was mild, in 8 years it was cold and in the remaining 7 years it was very cold. A company sells 1000 woollen coats in a mild year, 1300 in a cold year and 2000 in a very cold year. You are required to find the yearly expected profit of the company if a woollen coat costs Rs. 1730 and it is sold to stores for Rs. 2480.\n\nQ2 \na) Define the term \u201cStatistics\u201d and discuss its use in business and trade. Also point out its limitations.\n\nb) What are the various methods of collecting statistical data? Which of these is most reliable and why?\n\nQ3 \na) Find the Mean Deviation From the Median for the following data\n\n| Age of Workers | 20-25 | 25-30 | 30-35 | 35-40 | 40-45 | 45-50 | 50-55 | 55-60 |\n|---------------|--------|--------|--------|--------|--------|--------|--------|--------|\n| No. of Workers | 120    | 125    | 175    | 160    | 150    | 140    | 100    | 30     |\n\nb) A survey of 370 students from Commerce Faculty and 130 students from Science Faculty revealed that 180 students were studying for only C.A. Examinations, 140 for only Costing Examinations and 80 for both C.A. and Costing Examinations. The rest had offered part-time Management Courses. Of those studying for Costing only, 13 were girls and 90 boys belonged to Commerce Faculty. Out of 80 studying for both C.A. and Costing, 72 were from Commerce Faculty amongst which 70 were boys. Amongst those who offered part-time Management Courses, 50 boys were from Science Faculty and 30 boys and 10 girls from Commerce Faculty. In all there were 110 boys \n\nG. P.code 15543\n\nPage 1 of 2\n\nThe text in the image is as follows:\n\n**Paper / Subject Code: 89287 / Quantitative Analysis (DLOC)**\n\nin Science Faculty. Present the above information in a tabular form. Find the number of students from Science Faculty studying for part-time Management Courses.\n\n**Q4 a)** A departmental store gives in-service training to its salesmen which is followed by a test. It is considering whether it should terminate the service of any salesman who does not do well in the test. The following data give the test scores and sales made by nine salesmen during a certain period :\n\n| Test scores | 14 | 19 | 24 | 21 | 26 | 22 | 15 | 20 | 19 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Sales ('000 Rs.) | 31 | 36 | 48 | 37 | 50 | 45 | 33 | 41 | 39 |\n\nCalculate the coefficient of correlation between the test scores and the sales. Does it indicate that the termination of services of low test scores is justified? If the firm wants a minimum sales volume of Rs. 30,000, what is the minimum test score that will ensure continuation of service ? Also estimate the most probable sales volume of a salesman making a score of 28.\n\n**b)** Define a random variable and its mathematical expectation.\n\n**Q5 a)** Write a detailed note on least square regression.\n\n**b)** What are the test of skewness?\n\n**Q6**\n\n**a)** Explain the following point. Estimation Properties with Example\ni) Consistency\nii) Unbiasedness\n\n**b)** What is Hypothesis testing? For large samples explain\ni) Test of significance for a single mean\nii) Test of significance of difference between two means\n\n*************************************\n\n**Page 2 of 2**\n**15543**",
+      "TE/comp/sem-VI /CBCGS /Q \\(\\mid\\) FH-2022 \\(\\frac{31 / 05 / 2022}{3}\\)\n\nUniversity of Mumbai\n\nExaminations Summer 2022\n\nMax. Marks: 80\n\nTime: 2 hour 30 minutes\n\n| \\(\\underset{\\text { (20 }}{\\text { Q1 }}\\) | Choose the correct option for following questions. All the Questions are <br> compulsory and carry equal marks |  |\n| :---: | :---: | :---: |\n|  | 1. | Inspectors for a hospital chain with multiple locations randomly select some of their <br> locations for a cleanliness check of their operating rooms: <br> Option A: Cluster sampling <br> Option B: Stratified Sampling <br> Option C: Quota Sampling <br> Option D: Snowball Sampling |\n|  | 2. | In MLR, the square of the multiple correlation coefficient or $R^2$ is called the <br> Option A: Coefficient of determination <br> Option B: Variance <br> Option C: Covariance <br> Option D: Cross-product |\n|  | 3. | The mode of the calls received on 7 consecutive days $11,13,13,17,19,23,25$ is <br> Option A: $\\quad 11$ <br> Option B: $\\quad 13$ <br> Option C: $\\quad 17$ <br> Option D: $\\quad 23$ |\n|  | 4. | \"More than type Ogive\" and \"less than type Ogive\" for a distribution intersect at <br> Option A: Mean <br> Option B: Median <br> Option C: Mode <br> Option D: Origin |\n|  | 5. | In $\\quad$ method, the upper limit of one class is the lower limit of the next class. <br> Option A: Inclusive <br> Option B: Exclusive <br> Option C: Inter <br> Option D: Intra |\n|  | 6. | If the regression coefficients are $b_{y x}=0.5$ and $b_{x y}=0.46$, then the value of coefficient <br> of correlation $(r)$ is <br> Option A: $0.39$ <br> Option B: $0.48$ <br> Option C: $0.23$ <br> Option D: $0.25$ |\n|  | 7. | In regression analysis, if the independent variable is measured in Kilometers, the <br> dependent variable <br> Option A: Must also be in Kilometers <br> Option B: Must be in some unit of Distance <br> Option C: Cannot be in Kilometers | \n\n$1 \\mid P$ a g e\n\n## Step 1: Extracting Text from the Document Page Image\n\nThe provided document page image contains several sections with text. The main goal is to extract all the text exactly as it appears.\n\n## Step 2: Identifying and Extracting Text\n\nThe text in the document page image includes:\n\n- **Option D:** Can be any units\n- 8. A linear regression (LR) analysis produces the equation Y = 0.4X + 3. This indicates that:\n  - Option A: When Y = 0.4, X = 3\n  - Option B: When Y = 0, X = 3\n  - Option C: When X = 3, Y = 0.4\n  - Option D: When X = 0, Y = 3\n\n- 9. If all the dots of a scatter diagram lie on a straight line falling from left bottom corner to the right upper corner, the correlation is called......................\n  - Option A: Zero correlation\n  - Option B: High degree of positive correlation \n  - Option C: Perfect negative correlation\n  - Option D: Perfect positive correlation\n\n- 10. A point estimator is defined as \n  - Option A: A single value from the sample\n  - Option B: Average of all sample values\n  - Option C: Average of all population values\n  - Option D: A single value that is best estimate of unknown population parameter\n\n## Step 3: Continuing Text Extraction\n\nFurther text extraction includes:\n\n- **Q2 (20 Marks) Solve any Two Questions out of Three 10 marks each**\n  - A. What do you mean by a questionnaire? What is the difference between a questionnaire and a schedule? State the essential points to be remembered in drafting a questionnaire.\n\n  - B. In a simple study about coffee habits in two Towns A and B the following information is given \n    - Town A: Females were 40%, total coffee drinkers were 45% and female non coffee drinkers were 20%.\n    - Town B: Males were 55%, male non coffee drinkers were 30% and female coffee drinkers were 15%\n    Present the data into a table format\n\n  - C. Explain the following Point Estimation Properties with example \n    i) Consistency \n    ii) Unbiasedness\n\n## 4: Final Sections of Text\n\nAnd the final sections:\n\n- **Q3 (20 Marks) Solve any Two Questions out of Three 10 marks each**\n  - A. What is Hypothesis testing? Explain \n    i) Z-Test for single mean \n    ii) Z-Test for Difference of Mean \n\n  - B. Perform simple linear regression , Determine slope and intercept\n    - x | 1 | 2 | 3 | 3 | 4 | 5\n    - y | 8 | 4 | 5 | 2 | 2 | 0\n\n## 5: Conclusion\n\nThe extracted text is as follows:\n\n```\n| Option D: | Can be any units |\n|-----------|-------------------|\n|  8.       | A linear regression (LR) analysis produces the equation Y = 0.4X + 3. This indicates that: |\n|           |                                                     |\n| Option A: | When Y = 0.4, X = 3                               |\n| Option B: | When Y = 0, X = 3                                 |\n| Option C: | When X = 3, Y = 0.4                               |\n| Option D: | When X = 0, Y = 3                                 |\n|-----------|-------------------|\n|  9.       | If all the dots of a scatter diagram lie on a straight line falling from left bottom corner to the right upper corner, the correlation is called...................... |\n|           |                                                     |\n| Option A: | Zero correlation                                    |\n| Option B: | High degree of positive correlation                 |\n| Option C: | Perfect negative correlation                        |\n| Option D: | Perfect positive correlation                        |\n|-----------|-------------------|\n| 10.       | A point estimator is defined as                    |\n|           |                                                     |\n| Option A: | A single value from the sample                     |\n| Option B: | Average of all sample values                        |\n| Option C: | Average of all population values                    |\n| Option D: | A single value that is best estimate of unknown population parameter |\n| Q2 (20 Marks) Solve any Two Questions out of Three 10 marks each |                                                     |\n| A         | What do you mean by a questionnaire? What is the difference between a questionnaire and a schedule? State the essential points to be remembered in drafting a questionnaire. |\n| B         | In a simple study about coffee habits in two Towns A and B the following information is given  Town A: Females were 40%, total coffee drinkers were 45% and female non coffee drinkers were 20%. Town B: Males were 55%, male non coffee drinkers were 30% and female coffee drinkers were 15% Present the data into a table format |\n| C         | Explain the following Point Estimation Properties with example  i) Consistency  ii) Unbiasedness |\n| Q3 (20 Marks) Solve any Two Questions out of Three 10 marks each |                                                     |\n| A         | What is Hypothesis testing? Explain  i) Z-Test for single mean  ii) Z-Test for Difference of Mean  |\n| B         | Perform simple linear regression , Determine slope and intercept x | 1 | 2 | 3 | 3 | 4 | 5 y | 8 | 4 | 5 | 2 | 2 | 0 |\n```\n\nThe text in the image is as follows:\n\nThe data with regard to the output of gram and cost of seed and labour per hectare at eight farmers' fields, are as given below:\n\n| Sr. No. | Cost of produce (Y) (Rs./hectare) | Cost of Seed (X1) (Rs./hectare) | Cost of Labour (X2) (Rs./hectare) |\n| --- | --- | --- | --- |\n| 1 | 190 | 50 | 10 |\n| 2 | 50 | 30 | 10 |\n| 3 | 300 | 150 | 15 |\n| 4 | 100 | 50 | 15 |\n| 5 | 150 | 40 | 20 |\n| 6 | 90 | 40 | 10 |\n| 7 | 300 | 100 | 35 |\n| 8 | 120 | 60 | 14 |\n\na) Fit a regression $\\hat{y} = a + b_1X_1 + b_2X_2$.\nb) Find the coefficient of multiple determination ($R^2$).\nc) Also test the significance of regression (Given the appropriate Table value, $F = 13.27$, for a significance level of $\\alpha = 0.01$)\n\nQ4 (20 Marks)\n\nSolve any Four Questions out of Six\n\n|  |  |\n| --- | --- |\n| A | What is Stratified sampling? Explain the merits and limitations of Stratified sampling. |\n| B | Explain the following methods to check the performance of Regression Model <br> i) MAE <br> ii) MAPE |\n| C | In a trivariate distribution, the simple coefficients of correlation are as follows: <br> If $r_{12} = 0.86, r_{13} = 0.65$ and $r_{23} = 0.72$, calculate the coefficient of partial correlation $r_{12.3}$. |\n| D | What is diagrammatic representation of data? Explain its advantages. |\n| E | The manufacturer of a certain make of electric bulbs claims that his bulbs have a mean life of 25 months with standard deviation of 5 months. A random sample of 6 such bulbs gave the following values <br> Life of bulb in months $24,26,30,20,20,18$ <br> Is the manufacturer's claim valid at 1% level of significance?(Given that the table values of the appropriate test statistics at said level are 4.032,3.707 and 3.499 for 5, 6 and 7 degree of freedom respectively) |\n| F | Explain method of maximum likelihood with its advantages and disadvantages |\n\n$3|Page$",
+      "97B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E9\n97B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E9\n97B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E9\n97B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E9\n97B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E9\n97B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E9\n97B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E9\n97B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E9\n97B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E9\n38511 Page 1 of 2 \n \n  Duration: 3Hrs.                                                                                    Total Marks :80 \n  N.B. \n 1) Question number 1 is compulsory  \n 2) Attempt any three out of the remaining five questions.  \n 3) Assume suitable data if necessary and justify the assumptions.  \n 4) Figures to the right indicate full marks \n \n \nQ1  Answer the Following 20 \n a) Define \u201cStatistics\u201d. Explain Uses and Limitations of Statistics.  \n b) A random sample of size 100 has a standard deviation of 5. What can you  say \nabout the maximum error with 95% confidence is 1.96. \n \n c) What are assumptions of Multiple Linear Regression?  \n d) Distinguish between Null and Alternative hypothesis.  \n    \nQ2 a) Represent the following data by a percentage sub-divided bar diagram. \nItem of Expenditure Family A Family B \nIncome Rs 500 Income Rs 300 \nFood 150 150 \nClothing 125 60 \nEducation 25 50 \nMiscellaneous 190 70 \nSaving or Deficits +10 -30 \n \n10 \n b) Distinguish between primary data and secondary. What precautions should  be \ntaken in the use of secondary data. \n10 \n    \nQ3 a) The following Table gives the frequency distribution of the weekly wages(in \n\u201800RS.) of 100 workers in factory.   Draw the Histogram and frequency polygon of \nthe distribution. \n \nWeekly \nwages  \n(\u201900 RS) \n20-24 25-29 30-34 35-39 40-44 45-49 50-54 55-59 60-64 Total \nNo. of \n Workers \n4 5 12 23 31 10 8 5 2 100 \n \n \n10 \n b) The equation of two lines of regression obtained in correlation analysis are given \nbelow: \n2X=8-3Y                  and       2Y=5-X \nObtain the value of the correlation coefficient \n10 \n    Paper / Subject Code: 89287 / Quantitative Analysis (DLOC)\n97B76A771AFB602A30317394A88944E9\n97B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E9\n97B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E9\n97B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E9\n97B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E9\n97B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E9\n97B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E9\n97B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E9\n97B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E9\n97B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E997B76A771AFB602A30317394A88944E9\n38511 Page 2 of 2 \n \n   \n********************** \nQ4 a) From the data given below find: \na) The Two regression coefficients \nb) The Two regression equations \nc) The coefficient of correlation between the marks in Economics and Statistics  \nd) The most likely marks in Statistics if marks in Economics are 30. \n \nMarks in \nEconomics  \n25 28 35 32 31 36 29 38 34 32 \nMarks in \nStatistics \n43 46 49 41 36 32 31 30 33 39 \n \n10 \n b) Explain the following point Estimation Properties with Example \ni) Consistency \nii) Unbiasedness  \n10 \n    \nQ5 a) The data with regard to the cost of production of 8 different  drugs and cost of \ningredients and packaging cost, are as given below: \nSr \nNo \ncost of \nproduction \n(Rs.) \n(Y) \ncost of ingredients                  \n(in thousands of Rs) \n(X1) \npackaging cost(Rs.) \n(X2) \n1 100 17 19 \n2 79 50 54 \n3 100 90 75 \n4 129 30 36 \n5 158 15 16 \n6 106 20 25 \n7 58 20 24 \n8 78 50 53 \n \na)  it a  e  ession   = a + b1x1 + b2x2.  \nb) Find the coefficient of multiple determination (R2).  \nc) Also test the significance of regression. (Given F = 5.786, for a significance \nlevel of \u03b1 = 0.05) \n \n10 \n b) What is hypothesis testing? \ni) Z-Test for Single Mean \nii) Z-Test for Difference of Mean \n \n10 \n    \nQ6  Answer the following 20 \n a) Explain the method of maximum likelihood estimation.  \n b) Explain the Neyman Pearson Lemma  \n    \n    Paper / Subject Code: 89287 / Quantitative Analysis (DLOC)\n97B76A771AFB602A30317394A88944E9",
+      "3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D\n3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D\n3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D\n3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D\n3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D\n3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D\n3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D\n3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D\n3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D\n28560 Page 1 of 2 \n \n                                                         (3 Hours)                                                  Total Marks 80 \n NB   \n 1) Question number 1 is compulsory  \n 2) Attempt any three out of the remaining five questions.  \n 3) Assume suitable data if necessary and justify the assumptions.  \n 4) Figures to the right indicate full marks  \n    \nQ1  Answer the following 20  \n a) Define Statistics and list the limitations of statistics.  \n b) Explain sampling and purpose of sampling.  \n c) What is regression analysis? How does it differ from correlation  \n d) Show that sample variance (S2 ) is an unbiased estimator of population \nvariance ( \u03c32). Also illustrate with an example. \n \n    \nQ2 a) In a laboratory experiment on correlation research study, the equations to \nthe two regression lines were found to be 2x-y + 1 = 0 and 3x-2y+7 = 0.  \nFind the mean of x and y. Also work out the values of regression \ncoefficients and correlation coefficient between the two variables x and y. \n10 \n b) The frequency distribution of scores obtained by 250 candidates in an \nentrance tests is as follows. Draw a less than and more than frequency \ncurve (ogive) to represent the given data. Also what is the significance of \nthe point of intersection of the two ogive curves? \n \n \n10 \n    \nQ3 a) The following table gives the age of cars of a certain make and annual \nmaintenance costs. Obtain the regression equation for Maintenance costs, \ntaking age of the car as the independent variable. Also find the \nmaintenance cost for Age of the car = 5 years \n \nAge of cars  \n(in Years) \nMaintenance cost \n(In thousands of rupees) \n2 10 \n4 20 \n6 25 \n8 30 \n \n \n10 \n b) Explain with illustration the concept of Point estimation 10 \n    \nPaper / Subject Code: 89287 / Quantitative Analysis (DLOC)\n3807396A0DA7E51154F8C49B79ED4E2D\n3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D\n3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D\n3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D\n3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D\n3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D\n3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D\n3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D\n3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D\n3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D3807396A0DA7E51154F8C49B79ED4E2D\n28560 Page 2 of 2 \n \nQ4 a) Following is the data about the weights in Kgs of 10 Shipments (X1), the \ndistances they were moved (X2) and the damage that was incurred (Y). \ni) Fit a regression    = a + b1X1 + b2X2 \nii) Find the coefficient of multiple determination (R2 ). \niii) Also test the significance of regression (Given the appropriate \nTable value, F = 9.55, for a significance level of \u03b1 = 0.01) \n  \n \n10 \n b) Explain primary data and secondary data in detail 10 \n    \nQ5 a) Given r12 = 0.7, r13 = 0.61 and r23 = 0.4. Compute i) r23.1, ii) r13.2, iii) r12.3 10 \n b) Differentiate between the following pair of concepts: \ni) Critical Region and Region of acceptance. \nii) Null Hypothesis and Alternative Hypothesis \n10 \n    \nQ6  Write short note on 20 \n a) Pie chart and its advantages and disadvantages  \n b) Method of moments  \n c) Multiple Regression  \n d) Neyman Pearson Lemma  \n \n_________________________ \nPaper / Subject Code: 89287 / Quantitative Analysis (DLOC)\n3807396A0DA7E51154F8C49B79ED4E2D"
+    ],
+    "pyq_use_tables": true,
+    "syllabus_text": "**Module** | **Content** | **Hrs**\r\n-----------|---------------------------|------\r\n**1**       | **Introduction to Statistics** | 6\r\n           | Functions \u2013 Importance \u2013 Uses and Limitations of Statistics. Statistical data- Classification, Tabulation, Diagrammatic & Graphic representation of data \r\n**2**       | **Data Collection & Sampling Methods** | 6\r\n           | Primary & Secondary data, Sources of data, Methods of collecting data. Sampling - Census & Sample methods -Methods of sampling, Probability Sampling and Non-Probability Sampling.\r\n**3**       | **Introduction to Regression** | 8\r\n           | Mathematical and Statistical Equation \u2013 Meaning of Intercept and Slope \u2013 Error term \u2013 Measure for Model Fit \u2013R2 \u2013 MAE \u2013 MAPE.\r\n**4**       | **Introduction to Multiple Linear Regression** | 8\r\n           | Multiple Linear Regression Model, Partial Regression Coefficients, Testing Significance overall significance of Overall fit of the model, Testing for Individual Regression Coefficients\r\n**5**       | **Statistical inference** | 6\r\n           | Random sample -Parametric point estimation unbiasedness and consistence - method of moments and method of maximum likelihood.\r\n**6**       | **Tests of hypotheses** | 5\r\n           | Null and Alternative hypotheses. Types of errors. Neyman-Pearson lemma- MP and UMP tests.",
+    "syllabus_topics": {
+      "Data Collection & Sampling Methods": 6,
+      "Introduction to Multiple Linear Regression": 8,
+      "Introduction to Regression": 8,
+      "Introduction to Statistics": 6,
+      "Statistical inference": 6,
+      "Tests of hypotheses": 5
+    }
+  },
+  "pattern": {
+    "Q1": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q2": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q3": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q4": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q5": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    }
+  },
+  "syllabus_text": "**Module** | **Content** | **Hrs**\n-----------|---------------------------|------\n**1**       | **Introduction to Statistics** | 6\n           | Functions \u2013 Importance \u2013 Uses and Limitations of Statistics. Statistical data- Classification, Tabulation, Diagrammatic & Graphic representation of data \n**2**       | **Data Collection & Sampling Methods** | 6\n           | Primary & Secondary data, Sources of data, Methods of collecting data. Sampling - Census & Sample methods -Methods of sampling, Probability Sampling and Non-Probability Sampling.\n**3**       | **Introduction to Regression** | 8\n           | Mathematical and Statistical Equation \u2013 Meaning of Intercept and Slope \u2013 Error term \u2013 Measure for Model Fit \u2013R2 \u2013 MAE \u2013 MAPE.\n**4**       | **Introduction to Multiple Linear Regression** | 8\n           | Multiple Linear Regression Model, Partial Regression Coefficients, Testing Significance overall significance of Overall fit of the model, Testing for Individual Regression Coefficients\n**5**       | **Statistical inference** | 6\n           | Random sample -Parametric point estimation unbiasedness and consistence - method of moments and method of maximum likelihood.\n**6**       | **Tests of hypotheses** | 5\n           | Null and Alternative hypotheses. Types of errors. Neyman-Pearson lemma- MP and UMP tests.",
+  "pyq_count": 4,
+  "topic_count": 6,
+  "topics": {
+    "Data Collection & Sampling Methods": 6,
+    "Introduction to Multiple Linear Regression": 8,
+    "Introduction to Regression": 8,
+    "Introduction to Statistics": 6,
+    "Statistical inference": 6,
+    "Tests of hypotheses": 5
+  },
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "id": "M1",
+        "name": "Introduction to Statistics",
+        "val": 10,
+        "bloom": "Remember",
+        "color": "#3182bd"
+      },
+      {
+        "id": "M1.1",
+        "name": "Functions",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "M1.2",
+        "name": "Importance of Statistics",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "M1.3",
+        "name": "Uses and Limitations of Statistics",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "M1.4",
+        "name": "Statistical Data Classification",
+        "val": 2,
+        "bloom": "Apply",
+        "color": "#fdd0a2"
+      },
+      {
+        "id": "M1.5",
+        "name": "Tabulation",
+        "val": 2,
+        "bloom": "Apply",
+        "color": "#fdd0a2"
+      },
+      {
+        "id": "M1.6",
+        "name": "Diagrammatic & Graphic Representation",
+        "val": 2,
+        "bloom": "Apply",
+        "color": "#fdd0a2"
+      },
+      {
+        "id": "M2",
+        "name": "Data Collection & Sampling Methods",
+        "val": 10,
+        "bloom": "Remember",
+        "color": "#3182bd"
+      },
+      {
+        "id": "M2.1",
+        "name": "Primary & Secondary Data",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "M2.2",
+        "name": "Sources of Data",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "M2.3",
+        "name": "Methods of Collecting Data",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "M2.4",
+        "name": "Sampling Methods",
+        "val": 5,
+        "bloom": "Apply",
+        "color": "#fdd0a2"
+      },
+      {
+        "id": "M3",
+        "name": "Introduction to Regression",
+        "val": 10,
+        "bloom": "Remember",
+        "color": "#3182bd"
+      },
+      {
+        "id": "M3.1",
+        "name": "Mathematical and Statistical Equation",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "M3.2",
+        "name": "Meaning of Intercept and Slope",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "M4",
+        "name": "Introduction to Multiple Linear Regression",
+        "val": 10,
+        "bloom": "Remember",
+        "color": "#3182bd"
+      },
+      {
+        "id": "M4.1",
+        "name": "Multiple Linear Regression Model",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "M4.2",
+        "name": "Partial Regression Coefficients",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "M5",
+        "name": "Statistical Inference",
+        "val": 10,
+        "bloom": "Remember",
+        "color": "#3182bd"
+      },
+      {
+        "id": "M5.1",
+        "name": "Random Sample",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "M5.2",
+        "name": "Parametric Point Estimation",
+        "val": 5,
+        "bloom": "Apply",
+        "color": "#fdd0a2"
+      },
+      {
+        "id": "M6",
+        "name": "Tests of Hypotheses",
+        "val": 10,
+        "bloom": "Remember",
+        "color": "#3182bd"
+      },
+      {
+        "id": "M6.1",
+        "name": "Null and Alternative Hypotheses",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "M6.2",
+        "name": "Types of Errors",
+        "val": 5,
+        "bloom": "Understand",
+        "color": "#31a354"
+      }
+    ],
+    "links": [
+      {
+        "source": "M1",
+        "target": "M1.1"
+      },
+      {
+        "source": "M1",
+        "target": "M1.2"
+      },
+      {
+        "source": "M1",
+        "target": "M1.3"
+      },
+      {
+        "source": "M1.1",
+        "target": "M1.4"
+      },
+      {
+        "source": "M1.1",
+        "target": "M1.5"
+      },
+      {
+        "source": "M1.1",
+        "target": "M1.6"
+      },
+      {
+        "source": "M2",
+        "target": "M2.1"
+      },
+      {
+        "source": "M2",
+        "target": "M2.2"
+      },
+      {
+        "source": "M2",
+        "target": "M2.3"
+      },
+      {
+        "source": "M2.3",
+        "target": "M2.4"
+      },
+      {
+        "source": "M3",
+        "target": "M3.1"
+      },
+      {
+        "source": "M3",
+        "target": "M3.2"
+      },
+      {
+        "source": "M4",
+        "target": "M4.1"
+      },
+      {
+        "source": "M4",
+        "target": "M4.2"
+      },
+      {
+        "source": "M5",
+        "target": "M5.1"
+      },
+      {
+        "source": "M5.1",
+        "target": "M5.2"
+      },
+      {
+        "source": "M6",
+        "target": "M6.1"
+      },
+      {
+        "source": "M6",
+        "target": "M6.2"
+      },
+      {
+        "source": "M1",
+        "target": "M2",
+        "type": "sequential"
+      },
+      {
+        "source": "M2",
+        "target": "M3",
+        "type": "sequential"
+      },
+      {
+        "source": "M3",
+        "target": "M4",
+        "type": "sequential"
+      },
+      {
+        "source": "M4",
+        "target": "M5",
+        "type": "sequential"
+      },
+      {
+        "source": "M5",
+        "target": "M6",
+        "type": "sequential"
+      },
+      {
+        "source": "M1.4",
+        "target": "M2.4",
+        "type": "prerequisite"
+      },
+      {
+        "source": "M2.4",
+        "target": "M3.2",
+        "type": "prerequisite"
+      },
+      {
+        "source": "M3.2",
+        "target": "M4.2",
+        "type": "prerequisite"
+      }
+    ]
+  }
+}

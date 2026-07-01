@@ -1,0 +1,23 @@
+flask
+flask-cors
+groq
+pypdf
+numpy
+fpdf
+reportlab
+markdown
+python-dotenv
+gunicorn
+langchain
+langchain-community
+langchain-core
+# Cloud OCR uses Groq Vision
+Pillow
+pdf2image
+python-pptx
+pymupdf
+scikit-learn
+google-generativeai
+streamlit==1.32.0
+PyPDF2==3.0.1
+langchain-groq==0.0.1

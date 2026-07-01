@@ -1,0 +1,397 @@
+{
+  "id": "2c42c46b-6ceb-4abe-adfc-fb585802c022",
+  "title": "syllabus.png",
+  "created_at": "2026-03-30T10:51:29.420982",
+  "updated_at": "2026-03-30T10:51:29.420982",
+  "api_key": "",
+  "analysis_data": {
+    "default_allocation": {
+      "Data Collection & Sampling Methods": 2,
+      "Introduction to Multiple Linear Regression": 1,
+      "Introduction to Regression": 1,
+      "Introduction to Statistics": 1,
+      "Statistical inference": 2,
+      "Tests of hypotheses": 1
+    },
+    "extracted_header": "University of Mumbai\nDepartment: \nExam Name: Summer 2022\nSession/Year: Semester VI",
+    "frequency": {
+      "Data Collection & Sampling Methods": 4,
+      "Introduction to Statistics": 1,
+      "Statistical inference": 5
+    },
+    "paper_pattern": null,
+    "priority_scores": {
+      "Data Collection & Sampling Methods": 0.77,
+      "Introduction to Multiple Linear Regression": 0.6,
+      "Introduction to Regression": 0.6,
+      "Introduction to Statistics": 0.53,
+      "Statistical inference": 0.85,
+      "Tests of hypotheses": 0.375
+    },
+    "pyq_table_density": 0.3548,
+    "pyq_use_tables": true,
+    "syllabus_text": "Module  | Content  | Hrs\r\n---------|----------|-----\r\n**1**    | **Introduction to Statistics** | 6\r\nFunctions \u00e2\u20ac\u201c Importance \u00e2\u20ac\u201c Uses and Limitations of Statistics. Statistical data- Classification, Tabulation, Diagrammatic & Graphic representation of data\r\n**2**    | **Data Collection & Sampling Methods** | 6\r\nPrimary & Secondary data, Sources of data, Methods of collecting data. Sampling \u00e2\u20ac\u201c Census & Sample methods \u00e2\u20ac\u201cMethods of sampling, Probability Sampling and Non-Probability Sampling.\r\n**3**    | **Introduction to Regression** | 8 \r\nMathematical and Statistical Equation \u00e2\u20ac\u201c Meaning of Intercept and Slope \u00e2\u20ac\u201c Error term \u00e2\u20ac\u201c Measure for Model Fit \u00e2\u20ac\u201cR2 \u00e2\u20ac\u201c MAE \u00e2\u20ac\u201c MAPE.\r\n**4**    | **Introduction to Multiple Linear Regression** | 8\r\nMultiple Linear Regression Model, Partial Regression Coefficients, Testing Significance overall significance of Overall fit of the model, Testing for Individual Regression Coefficients\r\n**5**    | **Statistical inference** | 6\r\nRandom sample -Parametric point estimation unbiasedness and consistence - method of moments and method of maximum likelihood.\r\n**6**    | **Tests of hypotheses** | 5\r\nNull and Alternative hypotheses. Types of errors. Neyman-Pearson lemma- MP and UMP tests.",
+    "syllabus_topics": {
+      "Data Collection & Sampling Methods": 6,
+      "Introduction to Multiple Linear Regression": 8,
+      "Introduction to Regression": 8,
+      "Introduction to Statistics": 6,
+      "Statistical inference": 6,
+      "Tests of hypotheses": 5
+    }
+  },
+  "pattern": {
+    "Q1": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q2": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q3": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q4": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    },
+    "Q5": {
+      "description": "Two sub-questions (a & b) of 10 marks each",
+      "marks_per_question": 20,
+      "total_questions": 1,
+      "questions_to_attempt": 1
+    }
+  },
+  "syllabus_text": "Module  | Content  | Hrs\n---------|----------|-----\n**1**    | **Introduction to Statistics** | 6\nFunctions \u00e2\u20ac\u201c Importance \u00e2\u20ac\u201c Uses and Limitations of Statistics. Statistical data- Classification, Tabulation, Diagrammatic & Graphic representation of data\n**2**    | **Data Collection & Sampling Methods** | 6\nPrimary & Secondary data, Sources of data, Methods of collecting data. Sampling \u00e2\u20ac\u201c Census & Sample methods \u00e2\u20ac\u201cMethods of sampling, Probability Sampling and Non-Probability Sampling.\n**3**    | **Introduction to Regression** | 8 \nMathematical and Statistical Equation \u00e2\u20ac\u201c Meaning of Intercept and Slope \u00e2\u20ac\u201c Error term \u00e2\u20ac\u201c Measure for Model Fit \u00e2\u20ac\u201cR2 \u00e2\u20ac\u201c MAE \u00e2\u20ac\u201c MAPE.\n**4**    | **Introduction to Multiple Linear Regression** | 8\nMultiple Linear Regression Model, Partial Regression Coefficients, Testing Significance overall significance of Overall fit of the model, Testing for Individual Regression Coefficients\n**5**    | **Statistical inference** | 6\nRandom sample -Parametric point estimation unbiasedness and consistence - method of moments and method of maximum likelihood.\n**6**    | **Tests of hypotheses** | 5\nNull and Alternative hypotheses. Types of errors. Neyman-Pearson lemma- MP and UMP tests.",
+  "pyq_count": 2,
+  "topic_count": 6,
+  "topics": {
+    "Data Collection & Sampling Methods": 6,
+    "Introduction to Multiple Linear Regression": 8,
+    "Introduction to Regression": 8,
+    "Introduction to Statistics": 6,
+    "Statistical inference": 6,
+    "Tests of hypotheses": 5
+  },
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "id": "Introduction to Statistics",
+        "name": "Introduction to Statistics",
+        "val": 5,
+        "bloom": "Remember",
+        "color": "#3182bd"
+      },
+      {
+        "id": "Functions",
+        "name": "Functions",
+        "val": 3,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Importance of Statistics",
+        "name": "Importance of Statistics",
+        "val": 3,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Uses and Limitations of Statistics",
+        "name": "Uses and Limitations of Statistics",
+        "val": 4,
+        "bloom": "Analyze",
+        "color": "#fb6a4a"
+      },
+      {
+        "id": "Statistical Data",
+        "name": "Statistical Data",
+        "val": 4,
+        "bloom": "Analyze",
+        "color": "#fb6a4a"
+      },
+      {
+        "id": "Classification",
+        "name": "Classification",
+        "val": 3,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Tabulation",
+        "name": "Tabulation",
+        "val": 3,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Diagrammatic and Graphic Representation",
+        "name": "Diagrammatic and Graphic Representation",
+        "val": 4,
+        "bloom": "Analyze",
+        "color": "#fb6a4a"
+      },
+      {
+        "id": "Data Collection and Sampling Methods",
+        "name": "Data Collection and Sampling Methods",
+        "val": 5,
+        "bloom": "Remember",
+        "color": "#3182bd"
+      },
+      {
+        "id": "Primary and Secondary Data",
+        "name": "Primary and Secondary Data",
+        "val": 3,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Sources of Data",
+        "name": "Sources of Data",
+        "val": 3,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Methods of Collecting Data",
+        "name": "Methods of Collecting Data",
+        "val": 4,
+        "bloom": "Analyze",
+        "color": "#fb6a4a"
+      },
+      {
+        "id": "Sampling",
+        "name": "Sampling",
+        "val": 4,
+        "bloom": "Analyze",
+        "color": "#fb6a4a"
+      },
+      {
+        "id": "Census and Sample Methods",
+        "name": "Census and Sample Methods",
+        "val": 3,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Probability Sampling",
+        "name": "Probability Sampling",
+        "val": 4,
+        "bloom": "Analyze",
+        "color": "#fb6a4a"
+      },
+      {
+        "id": "Non-Probability Sampling",
+        "name": "Non-Probability Sampling",
+        "val": 4,
+        "bloom": "Analyze",
+        "color": "#fb6a4a"
+      },
+      {
+        "id": "Introduction to Regression",
+        "name": "Introduction to Regression",
+        "val": 5,
+        "bloom": "Remember",
+        "color": "#3182bd"
+      },
+      {
+        "id": "Mathematical and Statistical Equation",
+        "name": "Mathematical and Statistical Equation",
+        "val": 4,
+        "bloom": "Analyze",
+        "color": "#fb6a4a"
+      },
+      {
+        "id": "Intercept and Slope",
+        "name": "Intercept and Slope",
+        "val": 3,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Error Term",
+        "name": "Error Term",
+        "val": 3,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Measure for Model Fit",
+        "name": "Measure for Model Fit",
+        "val": 4,
+        "bloom": "Analyze",
+        "color": "#fb6a4a"
+      },
+      {
+        "id": "R2",
+        "name": "R2",
+        "val": 3,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "MAE",
+        "name": "MAE",
+        "val": 3,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "MAPE",
+        "name": "MAPE",
+        "val": 3,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Introduction to Multiple Linear Regression",
+        "name": "Introduction to Multiple Linear Regression",
+        "val": 5,
+        "bloom": "Remember",
+        "color": "#3182bd"
+      },
+      {
+        "id": "Multiple Linear Regression Model",
+        "name": "Multiple Linear Regression Model",
+        "val": 4,
+        "bloom": "Analyze",
+        "color": "#fb6a4a"
+      },
+      {
+        "id": "Partial Regression Coefficients",
+        "name": "Partial Regression Coefficients",
+        "val": 4,
+        "bloom": "Analyze",
+        "color": "#fb6a4a"
+      },
+      {
+        "id": "Testing Significance",
+        "name": "Testing Significance",
+        "val": 5,
+        "bloom": "Evaluate",
+        "color": "#de2d26"
+      },
+      {
+        "id": "Statistical Inference",
+        "name": "Statistical Inference",
+        "val": 5,
+        "bloom": "Remember",
+        "color": "#3182bd"
+      },
+      {
+        "id": "Random Sample",
+        "name": "Random Sample",
+        "val": 3,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Parametric Point Estimation",
+        "name": "Parametric Point Estimation",
+        "val": 4,
+        "bloom": "Analyze",
+        "color": "#fb6a4a"
+      },
+      {
+        "id": "Unbiasedness and Consistency",
+        "name": "Unbiasedness and Consistency",
+        "val": 4,
+        "bloom": "Analyze",
+        "color": "#fb6a4a"
+      },
+      {
+        "id": "Method of Moments",
+        "name": "Method of Moments",
+        "val": 3,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Method of Maximum Likelihood",
+        "name": "Method of Maximum Likelihood",
+        "val": 3,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Tests of Hypotheses",
+        "name": "Tests of Hypotheses",
+        "val": 5,
+        "bloom": "Remember",
+        "color": "#3182bd"
+      },
+      {
+        "id": "Null and Alternative Hypotheses",
+        "name": "Null and Alternative Hypotheses",
+        "val": 3,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Types of Errors",
+        "name": "Types of Errors",
+        "val": 3,
+        "bloom": "Understand",
+        "color": "#31a354"
+      },
+      {
+        "id": "Neyman-Pearson Lemma",
+        "name": "Neyman-Pearson Lemma",
+        "val": 4,
+        "bloom": "Analyze",
+        "color": "#fb6a4a"
+      },
+      {
+        "id": "MP and UMP Tests",
+        "name": "MP and UMP Tests",
+        "val": 5,
+        "bloom": "Evaluate",
+        "color": "#de2d26"
+      }
+    ],
+    "links": [
+      {
+        "source": "Introduction to Statistics",
+        "target": "Functions"
+      },
+      {
+        "source": "Introduction to Statistics",
+        "target": "Importance of Statistics"
+      },
+      {
+        "source": "Introduction to Statistics",
+        "target": "Uses and Limitations of Statistics"
+      },
+      {
+        "source": "Statistical Data",
+        "target": "Classification"
+      },
+      {
+        "source": "Statistical Data",
+        "target": "Tabulation"
+      },
+      {
+        "source": "Statistical Data",
+        "target": "Diagrammatic and Graphic Representation"
+      },
+      {
+        "source": "Data Collection and Sampling Methods",
+        "target": "Primary and Secondary Data"
+      },
+      {
+        "source": "Data Collection and Sampling Methods",
+        "target": "Sources of Data"
+      }
+    ]
+  }
+}
